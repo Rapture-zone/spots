@@ -1,0 +1,88 @@
+# fid|Name|Area|Skill|Wind|Season|Water|Tide|Launch|Hazards   (empty = take from the old page, - = the guide doesn't say)
+1|14 Mile Beach|Warroora Station, Coral Bay|Intermediate to advanced
+2|7 Mile Beach|Dongara|Intermediate to advanced
+3|9 Mile Beach|Esperance|Intermediate to advanced
+4|Applecross|Perth|Beginner to intermediate
+6|Augusta|South West|Beginner inside the inlet, intermediate to advanced over the sandbar
+7|Avalon Beach|Mandurah|Intermediate to advanced
+8|Brown Inlet|Shark Bay|Intermediate to advanced
+9|Bundegi Beach|Exmouth|Beginner to intermediate
+10|Cape Range|Exmouth|Intermediate to advanced
+11|Cervantes|Turquoise Coast|Beginner to intermediate
+12|City Beach|Perth|Advanced
+13|Cliff Head|Between Leeman and Dongara|Intermediate
+15|Coronation Beach|Geraldton|Intermediate to advanced
+16|Cottesloe|Perth|Intermediate to advanced
+17|Denham|Shark Bay|Beginner to advanced
+18|Dunes Beach|Exmouth|Advanced
+19|Dwyer’s Leap|Carnarvon|Beginner to intermediate
+20|Eagle Bluff|Shark Bay|Intermediate to advanced
+21|Fourth Beach|Esperance|Intermediate to advanced
+22|Free Beach|Port Denison|Intermediate to advanced, beginners on mellow days
+23|Geraldton|Mid West|Beginner to advanced, depending on the beach
+24|Gnaraloo Bay|Gnaraloo|Intermediate to advanced
+25|Gnaraloo Homestead|Gnaraloo|Intermediate to advanced
+26|Green Head|Turquoise Coast|Intermediate to advanced
+27|Greenough River Mouth|Cape Burney, Geraldton|Intermediate to advanced
+28|Port Gregory|Pink Lake, north of Geraldton|Intermediate to advanced
+30|Halls Head|Mandurah|Intermediate, beginners on mid to high tide
+31|Horrocks|North of Geraldton|Intermediate to advanced
+32|Jurien Bay|Turquoise Coast|Beginner to advanced (mid to high tide for beginners)
+33|Kalbarri|Mid West|Intermediate to advanced
+34|Lancelin|North of Perth|Beginner at Main Beach, advanced on the outer reef
+35|Ledge Point|North of Perth|Beginner to intermediate (mid to high tide for beginners)
+36|Leeman|Turquoise Coast|Intermediate to advanced
+37|Leighton Beach|Fremantle, Perth|Confident beginner to advanced
+38|Mandalay Beach|Walpole|Advanced
+39|Mauritius Beach|Exmouth|Intermediate to advanced
+40|Mesa|Cape Range, Exmouth|Intermediate to advanced
+41|Mildura Wreck|Exmouth|Advanced
+42|Milligan Island|Green Head|Intermediate to advanced
+46|Peaceful Bay|Between Walpole and Denmark|Intermediate to advanced
+47|Pelican Point|Carnarvon|Beginner to advanced (beginners stay clear of the river mouth)
+48|Pinnaroo Point|Hillarys, Perth|Beginner to advanced (beginners on mellow days)
+49|Point Quobba|North of Carnarvon|Advanced
+50|Port Kennedy|Rockingham|Beginner to intermediate (beginners on light days)
+51|Red Bluff|North of Carnarvon|Advanced|W to WSW (side-onshore to cross-shore)|-|Rolling swell and chop, flat sections are rare|-|Open beach with a heavy shore break|Dumping shore break, reefy point break, wind shadow, no rescue
+52|Safety Bay|Rockingham|Beginner to advanced
+53|Sandy Bay|Cape Range, Exmouth|Intermediate to advanced
+54|Sandy Cape|Jurien Bay|Intermediate to advanced
+55|Sandy’s Ladder|Port Denison|Intermediate to advanced
+56|Sebas Song|Wannanup, Mandurah|Beginner on light days, intermediate to advanced when it’s pumping
+57|Stan’s Camp|Ningaloo Coast|Advanced
+58|T-Bone Bay|Cape Range, Exmouth|Intermediate to advanced
+59|Tantabiddi|Ningaloo Coast|Advanced
+60|The Spot|Two Rocks|Intermediate to advanced
+61|Torpedo Bay|Exmouth|Advanced
+62|Town Beach Exmouth|Exmouth|Intermediate to advanced (it’s offshore)
+63|Trigg Beach|Perth|Advanced
+64|Turquoise Bay|Cape Range, Exmouth|Advanced
+65|Wedge Island|North of Lancelin|Intermediate to advanced
+66|Whalebone Point|Shark Bay|Intermediate to advanced
+67|Woodman Point|Coogee, Perth|Beginner to advanced
+68|Yardie Creek|Cape Range, Exmouth|Intermediate to advanced
+72|Dunn Bay|Dunsborough|Intermediate|NE to E (clean cross-shore), westerlies are gustier|Early summer mornings and frontal shifts|Shallow and calm behind the reef flats|-|Wide beach, quieter at the eastern end|Reef patches, SW seabreeze is blocked or offshore
+73|Eighty Mile Beach|Between Broome and Port Hedland|Intermediate to advanced|NW to W (cross-onshore to sideshore)|Dry season and the transitional months|Flat with a bit of chop, huge tidal flats|Low for the flats, high tide tightens the launch|Firm sand near the caravan park, 4WD|Isolation, no rescue, tidal currents
+74|Ellen Brook Reserve|Gracetown|Intermediate to advanced|SW seabreeze (cross-onshore)|-|Reef waves, long walls and kickers|-|Steep access and tight sand, drift launch or a hand|Reef, close-outs, cliffs, sketchy launch
+75|Hamelin Bay|South West|Intermediate to advanced|W to WNW (SW blows offshore at the main beach)|-|Sheltered, minimal swell inside the bay|-|Head north along the sand for a better angle|Offshore SW wind, reef patches, stingrays, no rescue
+76|Hampton|Dampier|Intermediate|W to WSW (mid-arvo to sunset)|Summer|Waist-deep and mellow, chop off the outer sandbars|Low to mid|Grassy rigging with parking right by the sand|Patchy reef, moored boats, shorebreak at high tide, offshore easterlies
+77|Hearson’s Cove|Karratha|Intermediate|ENE to E, early mornings|Winter|Tidal flats, ankle-deep butter as the tide drops|Mid to low|Big rigging area, tight at high tide|Mud and shell patches, rocky edges, mangroves to the east
+78|Honeycombs|Gracetown|Advanced|N to W on rare days (cross-shore)|-|Open ocean beach break|-|Wide sandy section clear of the reef|Waves, reef and rocks, gusts off the dunes, no rescue
+79|Injidup Beach|Yallingup|Advanced|N to W on rare days (cross-shore to cross-onshore)|-|Open ocean waves between reef zones|-|No formal area, self-launch away from the rocks|Rocks, reef, gusty SW, no rescue
+81|Kununurra|Lake Kununurra|Advanced|Land breeze, can build through the afternoon|-|Flat freshwater with light chop|-|No beach, drift launch or a rope off a tree|Trees, mud, drifting to the diversion dam, crocs
+82|Left Handers|Gracetown|Not recommended for kiting|SW seabreeze (cross-onshore to onshore)|-|Exposed reef break|-|South beach sits in a huge wind shadow|Reef, powerful shore break, offshore easterlies, wind shadow
+83|Onslow|Pilbara|Intermediate to advanced|SW to W, moderate to strong|-|Shallow and choppy off the spit|-|Clear sand, away from the old jetty|Murky uneven bottom, old pylons, shallow spots, no rescue
+84|Peppermint Grove Beach|Geographe Bay|Intermediate|W to NW (onshore to cross-onshore)|Warmer months|Breeze and chop on an open bay|Mid to high|Long sandy beach, self-launch|Offshore SE and S winds, sandbars at low tide, no rescue
+85|Port Hedland Spit|Port Hedland|Intermediate to advanced|NW to N in summer, E to NE in winter|Summer and winter|Flat between the spit and the shore|-|Sandy zones along the bank|Boat channel, strong tides, offshore winds, hidden rocks
+86|Preston Beach|South of Mandurah|Intermediate|SE to SSE|Summer|Rarely flat, small to moderate waves|Mid|Drive-on sandy beach, self-launch|Shore break, no rescue
+87|Pretty Pool|Port Hedland|Intermediate|N to NW|Summer|Broad shallow flats|High|No dedicated launch, self-launch|Tides up to 6 m, long flats at low tide, no rescue
+88|Redgate Beach|Margaret River|Intermediate to advanced|SSW to SW|-|Waves and shore dump|High, or while it’s moving|Small sandy gaps between the reef|Rips, rocks, reef, strong wind and swell
+89|Settlers Beach|Karratha|Intermediate to advanced|N to NNE|Winter (May to September)|Flat lagoons, small bumps around the point|Medium, or an outgoing high|Wide tidal beach, self-launch|Gusts near the headlands, stingers in summer, fast tides
+90|South Beach|Margaret River|Advanced|SW to W|Warmer months|Open swell with a strong shore break|Mid to high|Long clean sand with plenty of room|Shore dump, currents, submerged rocks, no rescue
+91|Surfers Point|Margaret River|Advanced|Summer seabreeze, variable|Summer|Powerful reef waves|Mid to high|Not much sand, most go out through the channel|Reef, big waves, strong currents
+92|Town Beach Broome|Broome|Intermediate to advanced|E to SSE land breeze, often light|Early dry season|Shallow tidal bay|High (mudflats at low)|Tricky getting in and out, self-launch|Hidden rocks, mudflats, very high tides, crocs, gear theft
+93|Turkey Point|Bunbury|Intermediate|NW to SW|Summer|Flat on the estuary side, small chop|High|Quiet beach, self-launch|Mudflats at low tide, fishing lines, no rescue
+95|Yallingup|South West|Advanced|S to SE seabreeze, mid-afternoon|Summer|Punchy swell and long rides|Mid to high|Main beach, straight into the surf|Reef, rip, shore break, wind can swing offshore
+97|Bunker Bay|Dunsborough|Intermediate to advanced|WNW to W (side-on)|Summer, and when fronts roll through|Not flat, rideable faces and little kickers|Mid to high|Plenty of room at the western end|Reef patches, swimmers, SW blows out to sea
+98|Busselton|Geographe Bay|Beginner to intermediate (never on a SW, it’s offshore)|WNW to W|Transitional weather and fronts|Flat and shallow|-|Wide, easy beaches|Offshore SW winds, swimmers, seagrass, the jetty
+99|Cable Beach|Broome|Intermediate to advanced|S to SW|Dry season|Open ocean, long clean runs|Mid to low|Hard-packed sand at low tide, rig near the dunes|Rocks and backwash at high tide, massive tides

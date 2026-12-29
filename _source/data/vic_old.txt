@@ -1,0 +1,42 @@
+@aire-river-mouth|Aire River Mouth|Great Ocean Road|Advanced
+@altona-beach|Altona Beach|Melbourne|Beginner to intermediate
+@allestree|Allestree|Portland|Intermediate to advanced
+@bells-beach|Bells Beach|Torquay|Advanced (expert surf only)
+@belfast-reserve|Belfast Reserve|Port Fairy|Intermediate to advanced
+@anglesea-river|Anglesea River|Surf Coast|Beginner to intermediate
+@blanket-bay|Blanket Bay|Great Otway|Advanced
+@cape-bridgewater|Cape Bridgewater|Portland|Intermediate to advanced
+@celia-lookout|Celia Lookout|Discovery Bay|Advanced (expert only)
+@crayfish-bay|Crayfish Bay|Great Otway|Not recommended for kiting
+@crofts-bay|Crofts Bay|Shipwreck Coast|Advanced
+@hutt-gulley|Hutt Gully|Surf Coast|Advanced
+@indented-head|Indented Head|Bellarine Peninsula|Beginner to intermediate
+@johanna-beach|Johanna Beach|Great Otway|Advanced
+@levys-point|Levy’s Point|Warrnambool|Intermediate to advanced
+@fitzroy-river-mouth|Fitzroy River Mouth|Between Portland and Port Fairy|Advanced
+@killarney-lagoon|Killarney Lagoon|Port Fairy|Beginner to intermediate
+@lorne|Lorne|Great Ocean Road|Intermediate to advanced
+@kennet-river|Kennet River|Great Ocean Road|Not recommended for kiting
+@marengo|Marengo|Apollo Bay|Intermediate
+@nuns-beach|Nuns Beach|Portland|Intermediate to advanced
+@moggs-creek|Moggs Creek|Great Ocean Road|Intermediate
+@nelson|Nelson|Ocean Beach, Glenelg River|Advanced
+@ocean-grove|Ocean Grove|Bellarine Peninsula|Intermediate
+@point-addis|Point Addis|Surf Coast|Advanced
+@point-henry|Point Henry|Geelong|Beginner to advanced
+@petersborough|Peterborough|Shipwreck Coast|Advanced
+@point-impossible-beach|Point Impossible|Torquay|Intermediate to advanced
+@point-danger|Point Danger|Torquay|Advanced
+@port-arlington|Portarlington|Bellarine Peninsula|Beginner inside the harbour, advanced outside the reef
+@port-fairy-bay|Port Fairy Bay|Port Fairy|Beginner at East Beach, intermediate to advanced at South Beach
+@port-melbourne|Port Melbourne|Melbourne|Beginner to intermediate
+@point-lonsdale|Point Lonsdale|Bellarine Peninsula|Not recommended for kiting
+@queenscliff|Queenscliff|Swan Bay|Beginner to intermediate
+@skenes-creek|Skenes Creek|Apollo Bay|Intermediate to advanced
+@saint-kilda|St Kilda|Melbourne|Beginner to advanced
+@saint-leonnards|St Leonards|Bellarine Peninsula|Beginner to intermediate
+@werribee-south|Werribee South|Port Phillip Bay|Beginner to intermediate
+@southcombe-beach|Southcombe Beach|Port Fairy|Confident beginner to advanced
+@yambuk|Yambuk Lake|Between Portland and Port Fairy|Beginner to intermediate
+@warnambool|Warrnambool|Lady Bay|Intermediate to advanced
+@gibson-beach|Gibson Beach|Port Campbell|Advanced (expert only)

@@ -1,0 +1,69 @@
+@corny-point|Corny Point|Yorke Peninsula|Intermediate to advanced
+@clinton|Clinton|Yorke Peninsula|Intermediate to advanced
+@chinamans-hat|Chinaman’s Hat|Yorke Peninsula|Intermediate to advanced
+@cowrie-island|Cowrie Island|Beachport|Intermediate
+@point-peter|Point Peter|Davenport Creek, Ceduna|Beginner in the lagoons, advanced in the surf to the south
+@false-bay|False Bay|Whyalla|Beginner to advanced (watch the razor fish and mud)
+@encounter-bay|Encounter Bay|Victor Harbor|Advanced
+@hardwicke-bay|Flaherty Beach|Hardwicke Bay, Yorke Peninsula|Intermediate to advanced (it’s offshore)
+@farm-beach|Farm Beach|Eyre Peninsula|Beginner to intermediate (never on SE to ENE, it’s offshore)
+@glenn-point|Glenn Point|Beachport|Advanced
+@troubridge|Goldsmith’s Beach|Troubridge, Yorke Peninsula|Intermediate to advanced
+@goolwa-beach|Goolwa Beach|Fleurieu Peninsula|Intermediate to advanced
+@gull-rock|Gull Rock|Fleurieu Peninsula|Advanced
+@haycock-point|Haycock Point|Fleurieu Peninsula|Intermediate
+@hove|Hove|Adelaide|Beginner to intermediate
+@ilfracombe-road|Ilfracombe Road|Yorke Peninsula|Advanced
+@kingston|Kingston|Limestone Coast|Beginner to advanced
+@largs-beach|Largs Beach|Adelaide|Beginner to intermediate
+@long-beach|Long Beach|Lings Road, Robe|Intermediate to advanced
+@moonlight-bay|Moonlight Bay|Eyre Peninsula|Beginner to intermediate
+@lucky-bay|Lucky Bay|Eyre Peninsula|Beginner to intermediate
+@marion-bay|Marion Bay|Yorke Peninsula|Intermediate to advanced
+@middleton-beach|Middleton Beach|Fleurieu Peninsula|Intermediate to advanced
+@lake-alexandria|Milang|Lake Alexandrina|Intermediate to advanced
+@mirani-court|Mirani Court|Adelaide|Beginner to intermediate
+@north-shields|North Shields|Port Lincoln|Beginner to intermediate
+@parham|Parham|Adelaide Plains|Beginner to intermediate
+@point-bell|Point Bell|Far West Coast|Advanced
+@pondalowie-bay|Pondalowie Bay|Yorke Peninsula|Advanced
+@port-hughes|Port Hughes|Yorke Peninsula|Beginner to intermediate
+@port-gibbon|Port Gibbon|The Sanctuary, Eyre Peninsula|Intermediate to advanced
+@port-neill|Port Neill|Eyre Peninsula|Beginner to intermediate
+@port-lincoln|Port Lincoln|Eyre Peninsula|Intermediate to advanced
+@port-paterson|Port Paterson|Port Augusta|Beginner to intermediate
+@port-vincent|Port Vincent|Yorke Peninsula|Beginner to intermediate
+@robe|Robe|Limestone Coast|Beginner to advanced
+@sheringa-beach|Sheringa Beach|Eyre Peninsula|Intermediate to advanced
+@lolo-beach|Lolo Beach|Sleaford Bay, Port Lincoln|Intermediate to advanced
+@smoky-bay|Smoky Bay|Eyre Peninsula|Beginner to intermediate
+@southend|Southend|Limestone Coast|Intermediate to advanced
+@stansbury|Stansbury|Yorke Peninsula|Beginner to intermediate
+@tiddy-widdy-beach|Tiddy Widdy Beach|Yorke Peninsula|Beginner to intermediate
+@venus-bay|Venus Bay|Eyre Peninsula|Intermediate to advanced
+@southport-beach|South Port Beach|Adelaide|Intermediate
+@waitpinga-beach|Waitpinga Beach|Fleurieu Peninsula|Advanced
+@wallaroo|Wallaroo|Yorke Peninsula|Beginner to intermediate (advanced if it’s offshore)
+@elliston|Elliston|Waterloo Bay, Eyre Peninsula|Beginner to intermediate inside the bay, advanced in the swell
+@goblet-bay|Goblet Bay|Yorke Peninsula|Advanced
+@whyalla|Whyalla|Eyre Peninsula|Beginner to intermediate
+@wauraltee-beach|Wauraltee Beach|Yorke Peninsula|Beginner to intermediate
+@sultana-point|Sultana Point|Edithburgh, Yorke Peninsula|Advanced
+@cape-jaffa|Cape Jaffa|Limestone Coast|Intermediate to advanced
+@cactus-beach|Cactus Beach|Far West Coast|Advanced
+@browns-beach|Brown’s Beach|Yorke Peninsula|Intermediate to advanced
+@black-rocks|Black Rocks|Limestone Coast|Intermediate to advanced
+@bird-island|Bird Islands|Yorke Peninsula|Intermediate to advanced (it’s offshore)
+@black-point|Black Point|Yorke Peninsula|Beginner to intermediate
+@baird-bay|Baird Bay|Eyre Peninsula|Intermediate to advanced (it can be offshore)
+@back-beach|Back Beach|Streaky Bay|Intermediate to advanced
+@arno-bay|Arno Bay|Eyre Peninsula|Beginner to intermediate
+@aldinga-beach|Aldinga Beach|Fleurieu Peninsula|Beginner close to shore, intermediate to advanced for the downwinder
+@black-fellows-caves|Blackfellows Caves|Limestone Coast|Intermediate
+@brown-bay|Brown Bay|Port MacDonnell|Intermediate to advanced
+@cape-banks|Cape Banks|Limestone Coast|Advanced
+@finger-point|Finger Point|Port MacDonnell|Advanced
+@nene-valley|Nene Valley|Limestone Coast|Intermediate
+@pelican-point|Pelican Point|Limestone Coast|Intermediate to advanced
+@picaninnie-ponds|Piccaninnie Ponds|Limestone Coast|Not recommended for kiting
+@port-macdonnell|Port MacDonnell|Limestone Coast|Beginner inside the harbour, advanced on the outer reef

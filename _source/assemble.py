@@ -1,5 +1,5 @@
 """Join pins, guides, quick facts, photos and directions into spots.json. Run: python3 assemble.py wa nt ..."""
-import json,re,sys,os,math
+import json,re,sys,os,math,glob
 from photos import pins,REPO,AB
 ST={v:k for k,v in AB.items()}
 G=json.load(open('guides.json'));OLD=json.load(open('oldfacts.json'));PH=json.load(open('photos.json'))
@@ -8,22 +8,33 @@ DIR={a:(float(b),float(c)) for a,b,c in (x.split(',') for x in open('dirs.txt').
 BADDIR={'dwyers-leap','dunes-beach','sandys-ladder'}
 VID=json.load(open('videos.json'))   # pin -> video id
 slug=lambda n:re.sub(r'[^a-z0-9]+','-',re.sub(r"['’]",'',n.lower())).strip('-')
+from match import nz
+OP={}
+_km=lambda a,b:math.hypot((a[0]-b[0])*111.2,(a[1]-b[1])*111.2*math.cos(math.radians(a[0])))
+SLUGVID={v[0]:k for k,v in OLD.items()}
+PH['bf']=dict(st='sa',photos=['blackfellows-1.jpg','blackfellows-2.jpg']);PIN['bf']=['bf','Black Fellows Caves','South Australia','-37.950771','140.470057','']
+MAN={'port-lincoln':'724','port-gibbon':'722','southport-beach':'731','kennet-river':'121','goolwa-beach':'701','port-hughes':'723','black-fellows-caves':'bf','baird-bay':'680'}
+def op(s):
+  return MAN.get(s) or min((p for p in pins if p[2] in('South Australia','Victoria')),key=lambda p:_km((float(p[3]),float(p[4])),DIR[s]))[0]
 K=['Wind','Season','Water','Skill','Ideal tide','Launch space','Hazards']
 def clean(t,title):
   ps=[re.sub(r'\s+',' ',x).strip() for x in re.split(r'\n+',t)];ps=[x for x in ps if x]
   if ps and len(ps[0])<90 and not re.match(r'(Welcome|Just|Tucked|Sitting)\b',ps[0]) and not re.search(r'[.!?]$',ps[0]): ps=ps[1:]
   out=[]
   for x in ps:
-    if re.fullmatch(r'(\+\d+|Directions|Wikipedia|The Margaret River Region|[\w .&-]{2,40}\n?\+\d+)',x): continue
+    if x.startswith('#') or x=='Camping' or re.fullmatch(r'(\+\d+|Directions|Wikipedia|The Margaret River Region|[\w .&-]{2,40}\n?\+\d+)',x): continue
     out.append(x)
   return out
 FIX=json.load(open('guide_fixes.json')) if os.path.exists('guide_fixes.json') else {}
 def load(sts):
   S=[]
   for st in sts:
-    for l in open(f'data/{st}.txt'):
+    for l in [l for q in sorted(glob.glob(f'data/{st}*.txt')) for l in open(q)]:
       if l.startswith('#') or not l.strip(): continue
-      f=l.rstrip('\n').split('|');pid,name,area,skill=f[:4];v=VID[pid];p=PIN[pid];old=OLD.get(v)
+      f=l.rstrip('\n').split('|');pid,name,area,skill=f[:4]
+      if pid[0]=='@': v=SLUGVID[pid[1:]];pid=op(pid[1:])
+      else: v=VID[pid]
+      v=v;p=PIN[pid];old=OLD.get(v)
       o={}
       if old:
         for x in old[1]:
@@ -33,6 +44,8 @@ def load(sts):
         if val.strip()=='-': o.pop(k,None)
         elif val.strip(): o[k]=val.strip()
       o['Skill']=skill;assert 'Wind' in o and 'Hazards' in o,(pid,name,o)
+      p=[*p];
+      if pid=='121': p[3],p[4]=DIR['kennet-river']  # its map pin sits at Skenes Creek
       ph=PH[pid];n=ph['photos'][:2]
       if pid=='15': n=[ph['photos'][0],ph['photos'][2]]
       g=clean(G[v][1],name)
@@ -47,7 +60,8 @@ def load(sts):
   for a in S:
     n=sorted((km(a,b),b['name'],b['st'],b['slug']) for b in S if b is not a)[:3]
     a['near']=[[x,str(max(1,round(k))),f'/{t}/{s}/'] for k,x,t,s in n if k<150]
-  u=[(a['st'],a['slug']) for a in S];assert len(u)==len(set(u)),[x for x in u if u.count(x)>1]
+  u=[(a['st'],a['slug']) for a in S];assert len({a['pid'] for a in S})==len(S),[a['name'] for a in S if [b['pid'] for b in S].count(a['pid'])>1]
+  assert len(u)==len(set(u)),[x for x in u if u.count(x)>1]
   return S
 if __name__=='__main__':
   S=load(sys.argv[1:]);json.dump(S,open('spots.json','w'),ensure_ascii=False,indent=1);print(len(S))

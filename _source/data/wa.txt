@@ -78,7 +78,7 @@
 87|Pretty Pool|Port Hedland|Intermediate|N to NW|Summer|Broad shallow flats|High|No dedicated launch, self-launch|Tides up to 6 m, long flats at low tide, no rescue
 88|Redgate Beach|Margaret River|Intermediate to advanced|SSW to SW|-|Waves and shore dump|High, or while it’s moving|Small sandy gaps between the reef|Rips, rocks, reef, strong wind and swell
 89|Settlers Beach|Karratha|Intermediate to advanced|N to NNE|Winter (May to September)|Flat lagoons, small bumps around the point|Medium, or an outgoing high|Wide tidal beach, self-launch|Gusts near the headlands, stingers in summer, fast tides
-90|South Beach|Margaret River|Advanced|SW to W|Warmer months|Open swell with a strong shore break|Mid to high|Long clean sand with plenty of room|Shore dump, currents, submerged rocks, no rescue
+90|South Beach|Cape Freycinet, Margaret River|Advanced|SE to SSW (cross shore to cross on-shore)|Summer|Indian Ocean swell, solid shorebreak|-|Open sand south of the cove|Rips every few hundred metres, granite and limestone, shorebreak, offshore E, nobody around to help
 91|Surfers Point|Margaret River|Advanced|Summer seabreeze, variable|Summer|Powerful reef waves|Mid to high|Not much sand, most go out through the channel|Reef, big waves, strong currents
 92|Town Beach Broome|Broome|Intermediate to advanced|E to SSE land breeze, often light|Early dry season|Shallow tidal bay|High (mudflats at low)|Tricky getting in and out, self-launch|Hidden rocks, mudflats, very high tides, crocs, gear theft
 93|Turkey Point|Bunbury|Intermediate|NW to SW|Summer|Flat on the estuary side, small chop|High|Quiet beach, self-launch|Mudflats at low tide, fishing lines, no rescue

@@ -1,0 +1,141 @@
+453|Bellbuoys|North Coast|Intermediate to advanced|W to WNW, WSW on a low tide|All year|Waves, with calmer water behind the point|Low|Wide sandy beach at low tide|Rocks, cobbles at high tide, offshore in anything southerly
+454|East Beach|Low Head, North Coast|Intermediate to advanced|W (cross-shore), NW to N in summer|All year|Peaky ramps and waves|Low to mid|Western end by the picnic shelters|Rocks, rips at low tide, gusty close in
+455|Low Head|Tamar River mouth|Intermediate|SW to NW|-|Flat inside the sandbar, chop beyond|Incoming, 2 hours either side of high|Grass near the bowls club|Current in the main channel, rocks, powerlines, swimmers
+456|Beauty Point|Tamar River|Intermediate to advanced|N to NW|Winter and spring|Tidal flat|A couple of hours either side of high|Sand by the playground|Wharves downwind, mud, oysters
+457|Kelso|Tamar River mouth|Intermediate|E, N or NE|Summer for the NE|Mostly flat|Mid to high, incoming|Grassy strip, launch from the sand|Strong tide at the edge of the flats, rocks, weed beds
+458|Greens Beach|Tamar River mouth|Beginner to advanced|NW to N|Summer|Smooth inside, ramps out the back|Low for space|Wide sandy terrace at low tide|Rock and reef flat to the east, tidal flow past Friend Point
+459|Badger Head|Narawntapu National Park|Intermediate to advanced|W to WNW, NE in summer|-|Proper surf|Low|Firm sand east of the rock patches|Gusts off the headland, rocks downwind in a NE
+460|Port Sorell|Bakers Point|Intermediate|W to NW|All year, best in spring|Sand flats and a tidal channel|Mid|Straight behind the sand at the campground|Strong current in the channel
+461|Hawley Beach|Port Sorell|Beginner to intermediate, advanced in a westerly|N to NE|Spring and summer|Knee to waist-deep over sand|2 hours either side of high|Grass strip, narrow beach at high tide|Tide rips through the channel, groynes, swimmers
+462|Griffiths Point|Bakers Beach|Advanced|W to WSW, after a strong NW|-|Clean wave lines|-|On the sand, watch the tide|Rocks and reef, gusts close in, estuary current
+463|Moorland Beach|Devonport|Intermediate|NW (cross-onshore)|Spring and summer|Small beach break|Mid|Grass by the gravel car park|Rock and cobble shelf, boat ramp traffic
+464|Devonport|Mersey Bluff Beach|Intermediate to advanced|NE to N|Summer|-|-|Grass in the park, away from the flags|Rocks at both ends, ships, swimmers
+465|Leith|River Forth|Intermediate|NW, W for a downwinder|Spring to summer|Small waves, flatter behind the shoals|Around high|Sand on the Turners Beach side|Strong tide in the river channel, rock flats
+466|Blackjacks|Ulverstone|Intermediate to advanced|NW to WNW|Spring|Flat between the reefs, swell further out|Three-quarter tide down|On the beach, clear of the campground|Reef, the training wall downwind
+467|Penguin|North Coast|Intermediate to advanced|E, or NE in summer|-|Reef patches off the beach|Top half of the tide|Tight, launch from the grass|Powerlines, rock shelves, limited room
+468|Sulphur Creek|Midway Beach|Intermediate|NW (cross-shore)|All year, best in spring|-|Mid|Grass at the car parks on the points|Road and railway behind, rock flats
+469|South Burnie|Burnie|Intermediate|NW, E on summer mornings|All year, best in spring|Choppy at the ramp end|Low half of the tide|Grass reserve behind the beach|Rock wall, ships, narrow at high tide
+470|Burnie|West Beach|Advanced|NE to E, or NW|Summer|-|-|Foreshore grass if it’s quiet|Port and ships, seawall, rocks, swimmers
+471|Cooee|Burnie|Advanced|NE to N, or E|Summer|Waves up a steep bank|-|Very tight, grass patch at the end|Powerlines, highway behind, rocks
+472|Somerset Beach|Between Burnie and Wynyard|Intermediate|NW, N to NE in summer|Winter and spring|Waves in an easterly|Mid|Lots of lawn, widest at the western end|Rock flats, river mouth and bridge downwind
+473|Boat Harbour Beach|North West Coast|Advanced|NE to E|Summer|Small to moderate waves|-|Only a few hundred metres of sand|Reef both ends, rips, boat ramp, swimmers
+474|Sisters Beach|Rocky Cape|Intermediate|N to NE, or NW|Spring and summer, fronts in winter|Chop and small waves|Mid to high|Sand toward the creek mouth|Rock flats, wind shadow from the hills
+475|Hellyer|Detention River|Intermediate to advanced|NW, or NE in summer|Summer|Surf outside, shallow river mouth inside|Around high|Sand spit at the river mouth|Strong tide through the mouth, gusts, reef
+476|Crayfish Creek|North West Coast|Confident beginner to advanced|NE to E|Summer|Small wind waves|Low|Southern end, huge flat beach at low tide|Port, breakwater and ships at the north end
+477|Peggs Beach|Near Stanley|Intermediate|ENE to E|November to April|-|Mid to high|Sand below the camp|Reef and rocks at low tide, horse riders
+478|Nutcrackers|East Inlet, Stanley|Intermediate, advanced in the offshore SW|NE (cross-shore), SW at low tide|Spring and summer|Flat channels between sandbanks|Low|Grass or sand in front of the shacks|Sandbanks that catch your fins, no beach at high tide
+479|Green Hills|Stanley|Beginner to advanced|SW (cross-onshore)|Spring and summer|Flat with a light chop|Top half of the tide|Grass pull-off by the road|Long walk at low tide
+480|Stanley|Tatlows Beach|Intermediate|NE (cross-shore)|Summer|Flat close in, bump and jump further out|Mid to high|Grass beside the walking track|Tidal currents, holes behind The Nut, long flats at low tide
+481|Godfreys Beach|Stanley|Intermediate to advanced|N to NE|Summer afternoons|Medium, messy waves|Low|Sand by the big car park|Submerged rocks, powerlines, gusts off The Nut, crowds
+482|Anthony Beach|West of Stanley|Intermediate, advanced in a SW|NE, W for a downwinder, SW (cross-offshore)|Summer, W in winter|Shallow bars with small waves|-|13 km of hard, flat sand|Tide rips through the inlet, remote
+483|Montagu|Robbins Passage|Advanced|SW (offshore)|Spring and summer|Glassy|-|Campground grass, clear of the vans|Offshore wind, deep tidal channel, rocks
+484|Mount Cameron Beach|Marrawah|Advanced|S to SW|Summer|Raw west coast waves|-|Walk in, plenty of sand|Strong rips, reef, big swell, sacred rock carvings to the north
+485|Marrawah|Green Point|Intermediate to advanced|S to SW|Summer|Smallest waves on the beach|-|Just north of the car park|Reef platforms, rips
+486|Periwinkle Beach|Marrawah|Advanced|SW (cross-onshore)|Summer|Big Southern Ocean swell|-|Short beach at the south end|Reef and rocks, permanent rip, offshore easterlies
+487|Nettley Bay|Marrawah|Advanced|SW, or NE (cross-offshore)|Summer|Reef waves|High|Tiny pocket of sand|Reef everywhere, cobbles, big swell
+488|Lighthouse Beach|West Point, Marrawah|Intermediate on small days, advanced in a swell|S to SW|Summer|Small in the corners, heavy in the middle|Mid|Sand back from the water|Reef out front, rock along the shore, rips
+489|Mawson Bay|Bluff Hill Point|Advanced|S to SSW, or NE|Summer|Big reef break|-|Sand at the north end of the cove|Reef shelves at low tide, big swell
+490|Edge Of The World|Arthur River|Advanced|WNW|-|Flatter in the mouth, 3 m waves outside|-|Well back on the wide sand|Hard-running channel, logs, huge swell
+491|Nelson Bay|South of Arthur River|Advanced|S to SW|Summer|Reef waves|-|Middle of the sand|Reef both sides, remote
+492|Couta Rocks|West Coast|Intermediate on small days, advanced in a swell|W to SW|-|Calmer inside the reef on small days|-|Very tight, 150 m of beach|Reefs and rocks through the bay
+493|Lady Kathleen|South of Couta Rocks|Intermediate to advanced|S to SW|Summer|Under a metre at the sand, bigger outside|Mid to low|Sand at mid to low tide|Rips between the reefs, rock, remote
+494|Gaffney Point|Temma|Intermediate to advanced, small swell only|S to SW|Summer|Flats inside the reef|-|Sand between the point and the shacks|Big swell, reef, remote
+495|Temma Harbour|West Coast|Advanced|S or NW on a small swell|-|Reef waves|-|Sheltered coves or the grass|Reefs just off the sand, wild seas
+496|Beechford|Curries River|Advanced|W, or NE in summer|All year|Smooth wind over a boulder bottom|Low to spot the reefs|Sand near the river mouth, last bit 4WD only|Boulders and reef, remote
+497|Granville Harbour|West Coast|Advanced|N to NW|Winter|West coast swell|-|Tight, short strip of sand|Rock downwind, powerlines, boulders
+498|Trial Harbour|West Coast|Advanced|N to NW|-|Reef and big swell|Tide dependent, the beach can disappear|A single 50 m gap of sand|Reef both sides, rips, wind shadow, isolated
+499|Ocean Beach|Strahan|Advanced|S to SW|-|Big, heavy surf, often around 3 m|-|Huge flat beach|Dozens of rips, heavy waves
+500|Bonnet Bay|Hells Gates, Macquarie Harbour|Advanced|N, or S on the lower tides|Winter is windiest|Deep, tea-coloured water|Low, incoming|Heaps of firm sand|Very strong current out the Gates, gusts
+501|Swan Basin|Macquarie Harbour|Intermediate to advanced|NE to E, usually light|-|-|-|Clearing off the road, wade out|Trees downwind, wind shadows, no real beach
+502|Lowana|Macquarie Harbour|Intermediate to advanced|W, or NW with the fronts|Summer|Decent chop|Low|Narrow strip of sand|Trees, road and powerlines behind
+503|Cockle Creek|Recherche Bay|Intermediate|NE to E|Summer|Flat|-|Sand beside the road, drift launch|Tree shadow, moored boats, gusts
+504|Lancasters|Recherche Bay|Intermediate|NE or SE, E sea breeze|Summer|Big, sheltered bay|Low|Sand at the back of the beach|Rocks, reef patches, remote, offshore westerlies
+505|Southport Jetty|Far South|Intermediate|SE to S|Summer|Flat and sheltered|-|Tight, small park and narrow sand|Moored boats, jetty, road behind
+506|Dover|Kents Beach|Intermediate to advanced|SE to E, usually light|Summer|Flat|-|Tight, narrow sand|Power poles, trees and the highway behind
+507|Little Roaring Bay|Huon River mouth|Intermediate|S to SW|Summer|Small swell|Mid to low|Middle of the beach|Gusts off the hills once it goes W
+508|Verona Sands|Huon River mouth|Beginner to intermediate|SE to SW|Afternoons|Wide and sheltered|-|Sand, clear of the boat ramp|Boats and trailers, run-off after rain
+509|Gordon|D’Entrecasteaux Channel|Intermediate|S (cross-shore)|Summer|-|-|Foreshore grass, drift launch|Trees, jetty downwind, fickle wind
+510|Middleton|D’Entrecasteaux Channel|Intermediate to advanced|S to SW|Summer|Deep quickly|-|Tight, small grass reserve|Trees, powerlines, jetty and moorings
+511|Cloudy Bay|Bruny Island|Advanced, intermediate at Cloudy Corner|S to SW, SE or W|Summer for the SE|Real waves, smaller at the Corner|Low for the drive to the Corner|5 km of beach|Strong rips, 4WDs, reef at the Corner
+512|Penguin View|The Neck, Bruny Island|Intermediate, advanced on the offshore side|E to S|Summer|Swell on the ocean side, butter flat on the bay side|-|On the beach, never in the dunes|Offshore wind on the bay side, penguin burrows
+513|Coningham|North West Bay|Advanced|N to E|Spring and summer|Calm, drops off quickly|-|Main car park end|Gusts, swimmers, moored boats
+514|Snug Beach|D’Entrecasteaux Channel|Intermediate|NE to SE|Spring and summer|-|-|Lawn at the recreation reserve|Moored boats, steep beach
+515|Blackmans Bay|South of Hobart|Advanced|SE to E|Summer|Small chop|-|Middle of the beach|Rock platforms, swimmers, limited room
+516|Kingston Beach|South of Hobart|Intermediate|ENE to SE|Summer|-|Mid to low|Sand away from the flags|Swimmers, shadows from trees and buildings
+517|Taroona|Hobart|Intermediate to advanced|E to SE|Summer|-|Either side of low|Tight, find a sandy gap|Rocks, trees behind, boats
+518|Nutgrove Beach|Sandy Bay, Hobart|Advanced|SE, or S|Summer|-|A couple of hours either side of high or low|Sand, clear of the swimmers|River current, trees and houses, fickle wind
+519|Bellerive|Hobart|Intermediate|SE or SW|Summer|Choppy with confusing bounce|-|Fine on a quiet day|Current, swimmers
+520|Howrah Beach|Hobart|Intermediate|SE to SW|Summer|-|-|Grass near Wentworth Park, or the sand|Rocks at Second Bluff, swimmers, gusty westerlies
+521|Glamorgan St|Tranmere, Hobart|Intermediate to advanced|S to SW, often 10 to 15 knots|Late spring to early autumn|-|Low, for more beach|Tight strip of sand and gravel|Rock shelves, houses and road, river current
+522|Hobart Airport|Five Mile Beach|Intermediate|N to NW|Winter|Big, shallow and flat|2 hours either side of high|Parking right by the water|The runway, powerlines, gusts
+523|Priscilla Park|Mortimer Bay|Intermediate|SW, or W to NW|Autumn and spring|Flat, choppy on a high tide|High|Narrow sand with trees behind|Shallow flats at low tide, muddy track
+524|South Arm Jetty|South Arm|Intermediate|W to SW|Autumn to spring|Small waves and chop|-|Grassy reserve|Jetty, boat ramp and rocks at the southern end
+525|South Arm|South Arm Neck|Intermediate at Schoolies, advanced on the ocean side|N to NNW inside, SE to S or NE on the ocean side|Autumn to spring inside, summer on the ocean side|Shallow flats inside, surf over the dunes|Mid|Walk out into the shallows|Powerlines, no beach at high tide, surf and rips on the ocean side
+526|Calverts Beach|South Arm|Intermediate to advanced|NE, or SW with a front|Summer|Bumpy waves and jumps|Mid|On the beach, not in the dunes|Ten or more rips, closeouts, rocks under Goat Bluff
+527|Clifton Beach|South Arm|Intermediate to advanced|NE, or SE|Summer|Waves, often a metre or more|-|Wide patch of sand at the western end|Rips, headland rocks, swimmers
+528|Cremorne|Frederick Henry Bay|Intermediate|E to SE|Summer|Small waves over sand shoals|-|Beach reserve halfway along|Fast tidal channel at the lagoon mouth, oysters in the lagoon
+529|Ralphs Bay|Lauderdale|Beginner to intermediate in a S, intermediate in the cross-offshore SE|S to SE|Summer|Butter flat and shallow|Top half of the tide|Sand between the road and the water|SE pushes you away from the beach, road behind, weed
+530|Bambra Reef|Roches Beach|Intermediate|NE, or SE to S|Summer|Short chop|Low|Narrow sand just south of the rocks|Reef downwind in a SE to S, groynes, houses
+531|7 Mile Golf|Seven Mile Beach|Intermediate|S to SW with swell|-|Ramps and waves|Low|Sand in front of the links|Tidal pull at the spit, airport zone to the west
+532|Okines|Dodges Ferry|Intermediate|S, or NW in the cooler months|Summer|Wide, shallow flats|Mid to high, incoming|Sand at the north end|Strong tide in the deep channel
+533|Carlton|South East|Intermediate to advanced|SW (best toward Park Beach)|Autumn to spring|Waves|-|Sand over the dune tracks|Nasty shorebreak, permanent rip, river mouth currents
+534|Primrose Sands|Storm Bay|Intermediate|S to SW|Summer|-|-|Middle of the beach|Gusts near the headlands, poor water quality at times
+535|Connellys Marsh|Frederick Henry Bay|Beginner to intermediate|W to WSW, or S|Spring and summer|Shallow, mostly flat|Mid to high|-|Creek at the southern end, dry flats at low tide
+536|Carlisle Beach|South of Dunalley|Intermediate|W to NW|Spring to summer|Shallow, mostly flat|Half tide or higher|Little beach at high tide, some grass to the south|Highway right behind, weed
+537|Pirates Bay|Eaglehawk Neck|Intermediate to advanced|NE (cross-onshore)|Summer|Solid swell and a sandbar|-|Beach near the car parks at the Neck|Strong rips, lulls and gusts
+538|Safety Cove|Port Arthur|Intermediate to advanced|SE (cross-onshore)|-|Heavy shorebreak in a swell|-|Northern end, on the sand|Shorebreak, reef to the north, gusts
+539|Big Possum|Port Arthur|Advanced|NE, gusty|Summer|-|-|Very tight, 20 m lines fill the beach|Jetties, moored boats, trees and road
+540|White Beach|Tasman Peninsula|Intermediate|WSW|-|Small ripples and glassy water|Low to mid|Skinny strip of sand|Trees behind, fish farm pens
+541|Roaring Beach|Tasman Peninsula|Advanced|S, or SW with a front|Summer|Full southerly swell|Mid to low|Middle of the beach|Heavy shorebreak, strong rip, rocky headlands
+542|Nettie Beach|Sloping Main, Tasman Peninsula|Intermediate|W to NW, gusty|Autumn to spring|Clear and shallow|-|Sand near the car park end|Bluff and trees in the corner, gusts
+543|Lime Bay|Tasman Peninsula|Beginner to intermediate|NE (cross-onshore)|Summer|Shallow, clear and flat|-|Away from the families and dinghies|Gusts, stronger wind further out, weed
+544|Marion Bay|South East|Intermediate|NE, or S to SE|December to April|Small swell out front, flatter inside|Any|Loads of space|Gusts in a westerly, long swim near the channel
+545|Jack’s Beach|Rheban|Intermediate|N, or E|Summer|-|-|Sand north of the shacks|Rocks and reef to the south, moored boats, private sanctuary up the beach
+546|Rheban Beach|Mercury Passage|Intermediate|N, or E in summer|All year|Small swell|-|Plenty of sand at the northern end|Patchy wind at the top end, offshore westerlies
+547|Spring Beach|Orford|Intermediate|N, or NE|All year|Around a metre, some bump|-|Sand near the car park|Rocky headland to the south, rips, offshore westerlies
+548|Orford|Raspins Beach|Intermediate|E to SE|Spring and summer|Small, friendly waves|-|Beach side of the reserve|Offshore gusty SW, river mouth rock walls
+549|Triabunna|Spring Bay|Intermediate|SE (steadier), or NE|Summer|Shallow and sheltered|-|-|Moorings, jetties and the ferry, weed at low tide
+550|Boltons Beach|East Coast|Intermediate|NE (cross-onshore)|Summer|Around a metre of swell|-|Southern end by the creek|Rocks downwind, remote
+551|Saltworks|Little Swanport|Intermediate to advanced|NE to E, or SE|Spring and summer|Swell outside, tight estuary inside|Incoming for the estuary|Large grassy area|Boulders at both ends, gusts
+552|Mayfield Bay|South of Swansea|Intermediate|NE (cross-onshore), lighter|December to April|-|-|Sand south of the campground|Highway, rocks, swimmers
+553|Kelvedon Beach|South of Swansea|Intermediate|NE, or S to SSW|Summer|Waves when the swell lines up|-|Car park side or the grass by the boat shed|Punchy shorebreak, cobbles, offshore westerlies
+554|Cressy Beach|South of Swansea|Intermediate|S to SE|-|Small waves and chop|-|About 500 m of sand|Rocks at both ends, highway behind
+555|Coswell Beach|Swansea|Intermediate|NE to E|Summer|Chop in a southerly|-|Narrow sand near the car park|Boulders, rocks mid-beach, offshore westerlies
+556|Swansea|Jubilee Beach|Intermediate|SE to E, lighter|Summer, then spring|Calm to a little chop|-|Grass reserve behind the sand|Jetty and boat ramp, weed, rocks to the north
+557|9 Mile Beach|Dolphin Sands, Swansea|Intermediate, advanced in the offshore NE|SW, SE or W|Winter and spring|Small, punchy waves|-|13 km of skinny sand|Offshore NE, river mouth to the east
+558|Point Meredith|Swanwick|Intermediate|S to SE (cross-shore), often light|-|Flat|Top half of the tide|From a public access spot|River mouth runs hard, moorings, private jetties
+559|Sandpiper Beach|Swanwick|Intermediate|S, or W in winter|Summer|Flat behind the shoals|-|Sand, well down from the inlet|Tide rips through the deep channel, nesting birds
+560|Richardsons Beach|Coles Bay|Intermediate to advanced|W (onshore)|Autumn to spring|Chop, deep close in|-|Toward the middle|Moored boats, campers
+561|Moulting Lagoon|Coles Bay|Check with Parks before riding, intermediate if allowed|NE (cross-shore)|Spring and summer|Knee deep and weedy|-|No real beach, soft mud|Restricted wetland, hidden timber, duck season closures
+562|Friendly Beaches|Freycinet|Intermediate to advanced|NE to N|December to March|Chop and 1 to 3 ft waves|Any|Out front of the main car park|Dumping shorebreak, rocks, no lifeguards
+563|Bicheno|Redbill Beach|Intermediate to advanced|N to NE|December to March|Lumpy and bouncy|-|Middle of the beach|Granite downwind, shorebreak, penguin reserve
+564|Denison|North of Bicheno|Intermediate to advanced|NE to SE, or N|Summer|1 to 1.5 m waves|Low, for a huge beach|Sand by the highway car parks|Plenty of rips
+565|Seymour|North of Bicheno|Intermediate|NE, or E to SE|Spring and summer|Smaller in the corner, bigger to the south|-|Hard-packed sand by the access track|Lumpy wind behind Long Point
+566|Lagoon Beach|Chain of Lagoons|Intermediate to advanced|NE, or E to S|Summer|A metre or more|-|Open sand out front of the camp|Rips, shifting creek mouths
+567|Four Mile Creek|East Coast|Intermediate to advanced|NE to NNE, or SE|Summer|Bumpy, with ramps|Low to mid, for more beach|Northern end, clear of the boulders|Boulders, surfers, offshore westerlies
+568|Falmouth|East Coast|Intermediate to advanced|NE to N, or SE to S|Summer|Beach break|-|North of the lagoon outlet|Dirty wind at the south end, swimmers near Scamander
+569|Scamander|East Coast|Intermediate to advanced|NE, or SE|Spring and summer|Peaky banks off the river mouth|-|Sand just south of the mouth|Hard-running river channel, swimmers
+570|Shelly Point|Beaumaris|Intermediate to advanced|NE, or SE to S|Spring and summer|Solid surf peaks|-|The beach with the reef upwind of you|Reef, scattered rocks, rips
+571|Dianas Beach|North of Beaumaris|Intermediate to advanced|NE to SE|Summer|Up to 1.5 m|-|Big sand flat by the basin mouth|Rips at the north end and inlet
+572|Peron Dunes|St Helens Point|Intermediate|NE, or E to SE|December to March|Small to medium waves|Low to mid|Heaps of room, after a walk over the dunes|Rips along the bar, big swell
+573|Blanche Point Cove|St Helens Point|Advanced|SE, small swell only|-|Down-the-line waves|Incoming or around high|Eastern end, clear of the rocks|Savage rip from the barway, gusts, closeouts
+574|St Helens|Georges Bay|Intermediate|N to NW|Summer|Flat and shallow|-|Thin strip of sand, wade out|Powerlines, trees and road, turbulent wind
+575|Humbug|Georges Bay|Intermediate|NE to SE|Summer|Flat to light chop|-|Skinny beach, drift launch|Powerlines and road, moored yachts, stones
+576|Binalong Bay|Bay of Fires|Intermediate|NE|Summer|Around a metre of swell|-|Near the footbridge|Swimmers, offshore westerlies
+577|Swimcart Beach|Bay of Fires|Intermediate|N to NE|Spring and summer|Around a metre of swell|-|Northern half, on the dry sand|Boulders, rips, shorebreak
+578|Sloop Lagoon|Taylors Beach|Intermediate to advanced|NE, or N|Spring and summer|Surf|-|Follow the track down to the beach|Permanent rip along the southern rocks
+579|Honeymoon Beach|Bay of Fires|Intermediate to advanced|NE (cross-onshore)|Summer|Waves|-|Wide sand near the lagoon mouth|Rips, boulders, shorebreak
+580|Fancies|The Gardens, Bay of Fires|Intermediate to advanced|E or N, NW|Summer|Swell softened by the reef|Mid to high|Sand away from the granite|Reef, rocks and weed patches
+581|Policemans|Ansons Bay|Intermediate to advanced|NE (cross-onshore)|Summer|Turquoise sandbars and shallow flats|Incoming|Sand below the campground|Channel pulls hard on the way out, remote
+582|Picnic Rocks|Eddystone Point|Intermediate to advanced|SE, or N to NE|-|Usually under a metre|-|Creek mouth, more room to the south|Granite boulders well out to sea
+583|Stumpys|Mount William National Park|Intermediate, advanced in the offshore W to NW|N to E|Summer|Around a metre, flat in the offshore|-|Wide, soft beach|Reefs off Stumpys Rock, shorebreak, remote
+584|Musselroe Bay|North East|Intermediate|W to NW|All year|Shallow glass and wind chop|Either side of high|Uneven grass in the car park|Gusts, power poles, boulders on a dropping tide
+585|Little Musselroe|North East|Intermediate|SE, or NE to E|Summer|Light chop|High for the inlet|Tiny beach|Offshore westerlies
+586|Lemons|Petal Point, Cape Portland|Confident beginner to advanced|W to NW|-|Broad and flat|-|Sand clear of the creek mouth|Boats launching at high tide, offshore easterlies
+587|Tomahawk|North East|Intermediate|NE to E, or W (cross-offshore)|Summer|Sand flats, sometimes a flat lagoon|-|Beach in front of town|Gusty westerlies, small boats
+588|Mathers|Waterhouse Point|Intermediate|NW, or N|Spring|Small and friendly|-|Wide sand, walk south-east first|Rock patches at low tide, offshore W to SW, remote
+589|Croppies|Waterhouse|Advanced|N to W|-|Waves into a small, rocky bay|Mid to low|Tight, launch from the middle|Reef both ends, rip, tricky landing
+590|Barnbougle|Bridport|Intermediate to advanced|W to NW|All year, best in spring|Small, crumbly wind waves|Low|Wide, firm sand|River current on a falling tide, moving sandbanks
+591|Bridport|Anderson Bay|Intermediate|NW, or E to NE in summer|Spring|Small waves, flats near the river mouth|-|East of the river mouth, well up the beach|Boats, training wall, drained flats at low tide
+592|Adams|Bridport|Intermediate|N to NW, or W|Spring|Small waves, flatter to the west|Mid to high|A few hundred metres west of the point|Granite, rips near the point at low tide
+593|Spring Bay|Lades Beach, Bridport|Intermediate|N to NE, light|Spring and summer|Very little swell|2 hours either side of high|Sand away from the farm fences|Offshore westerlies, fallen trees, river channel

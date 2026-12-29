@@ -1,0 +1,91 @@
+149|Tully Heads|Cassowary Coast|Intermediate|SE to E, light to moderate|Summer|Small ocean chop|Mid to high|Long open beach|Snags and logs, river outflow, shallow bars at low tide
+150|1770|Discovery Coast|Intermediate to advanced|N to E, often light|-|Protected and waist-deep behind the sandbanks|Slack water or neaps|From the sandbanks, by boat, SUP or a walk at low tide|Tidal current rips around the bend, moored yachts
+151|Agnes Water|Discovery Coast|Intermediate to advanced, beginners on mellow days|ESE to SE|-|Beach break, waist to head-high|Mid to high|Long open beach|Surf, long walks and shallows at low tide
+152|Airlie Beach|Whitsundays|Not recommended for kiting (experienced wing foilers only)|Gusty, with the odd northerly|-|Sheltered harbour|-|Narrow beaches with rocks and seawalls|Gusty wind, boat traffic, rocks
+153|Alva Beach|Ayr, Burdekin|Beginner to intermediate on the flats, advanced out the back|-|-|Tidal slicks inside, up to 2 m of swell outside|Mid to incoming|Plenty of space and easy beach access|Exposed and remote, sludge at low tide
+154|Archers Point|Cooktown|Beginner to advanced (beginners on the right tide)|SE trades, strong and steady|Dry season (May to October)|Shallow lagoon, chop and open sea|Mid to high|Firm sand|Rocky outcrops, unsealed road, no facilities
+155|Balgal Beach|North of Townsville|Intermediate|NE to ESE|Warmer months|Shallow and smooth, butter near the river mouth|Low for the flats, mid to high for an easy launch|Plenty of room, side access tracks|Stingers, crocs, gusty SE trades
+156|Bangalee|Yeppoon|Confident beginner to advanced|SE, side-on|-|Sandbars at low tide, small swell on the high|Mid to high|Soft sand and lots of space|Driftwood, stingers, rocks at the northern end
+157|Blacks Beach|Mackay|Beginner to advanced|Afternoon seabreeze|All year|Rolling windswell, mellow|Mid to high|Wide open, over 6 km of sand|Long walks at low tide, swimmers
+159|Bucasia|Mackay|Beginner to intermediate|E to SE|-|Small swell and manageable chop|Mid to high|Gentle, wide beach|Muddy creek mouths, small rips near the headlands
+160|Buckley’s Hole|Bribie Island|Intermediate|S to SW|-|Sheltered and shallow|Mid to high|Informal, from the Bongaree side|Mudflats, tidal currents, weed, boats
+161|Buddina|Sunshine Coast|Intermediate to advanced|E to SE|-|Ocean swell over sandbars|Mid to high|Kilometres of space, grassy rigging|Punchy shorebreak, rips, swimmers
+162|Burleigh Beach|Gold Coast|Advanced|ESE to SSE|-|Ocean swell|-|Wide sand, well away from the flags|Crowds, flagged swim zones, wind shadow near the headland
+163|Burnett Heads|Bundaberg|Intermediate to advanced|NW to NNE|-|Butter flat inside the walls, deeper outside|Mid to high|Grass, with a ramp nearby|Sticky mud, debris, outgoing current, marina traffic
+164|Bushland Beach|Townsville|Beginner to intermediate|SE to ESE (side-onshore)|-|Long, shallow and smooth|Mid to high, rising|Wide sloping beach|Wind shadow on the beach, long walks at low tide
+165|Cape Hillsborough|Between Mackay and Bowen|Intermediate to advanced|SE (gusty with too much south)|-|Glassy with small kickers|1 to 2 hours either side of high|Wind shadow at the launch, fills in offshore|Rocks, fast tides, no beach on a big high
+166|Cape Palmerston|South of Mackay|Advanced|SE to ESE|-|Shallow lagoons and smooth channels|A couple of hours either side of mid to high|Remote, no facilities|Fast-draining tide, reef, mud, very remote
+167|Cardwell|Cassowary Coast|Intermediate to advanced|E to SE, gusty|-|Flat to lightly choppy|Mid to high|Informal, plenty of space|Crocs, gusts and holes, mud at low tide
+168|Carmila|South of Mackay|Advanced|E to NE, lighter|-|Mellow and open when there’s water|Mid to high|Undeveloped beach|Crocs near the creeks, huge tidal flats, no rescue
+169|Causeway Lagoon|Yeppoon|Beginner to intermediate|E to SE|-|Protected lagoon with a sandy bottom|Mid to high|Easy, used for lessons|Shallow and patchy at low tide, learners
+170|Clairview|Between Mackay and Rockhampton|Advanced|E to SE|-|Long open runs with minimal chop|Mid to high|Open coast, booties needed|Crocs, rocks, kilometres of flats, no rescue
+171|Conway Beach|South of Airlie Beach|Advanced|SE to E|-|Flatter close in, light chop further out|-|Long stretch of sand|Crocs, shifting sandbanks, remote
+172|Coolum Beach|Sunshine Coast|Intermediate to advanced|NE to ESE|Summer|Open ocean chop and surf|-|Wide beach|Surf, swimmers, surfers
+173|Cotton Tree|Maroochydore|Intermediate|N to NE, E works too|-|Beach break out front, softer at the river mouth|-|Plenty of beach|Shifting channels, swimmers, surfers
+174|Cowley Beach|Cassowary Coast|Intermediate|E to SE (cross-onshore)|Dry season|Rolling beach chop|-|Open beach with loads of room|Shifting sandbanks, remote
+175|Cungulla|South of Townsville|Beginner to intermediate|E to ESE|-|Large flat sections between the channels|-|Open beach, few obstacles|Tidal movement, shifting channels
+176|Currimundi|Sunshine Coast|Intermediate to advanced|E to SE (onshore)|-|Choppy beach break|-|Wide but fully exposed|Shifting currents, swimmers, surfers
+177|Currumbin Alley|Gold Coast|Intermediate|E to ENE|-|Flat inside, ocean chop and swell outside|Mid to high|Tight launch|Crowds, swimmers, SUPs, shifting channels
+178|Dingo Beach|Whitsunday Coast|Intermediate|N to NE|-|Flat to lightly choppy|High|Easy rigging near the beach|Patchy wind close in, shallow at low tide
+179|Don River|Bowen|Beginner to advanced|SE to SSE, afternoons|All year|Sandbars, shallow lagoons and flat channels|Mid to low|Loads of rigging space|Long walk back if you drift, moving channels
+180|Dorrigo|Inskip, Rainbow Beach|Intermediate|E to SE|-|Rolling chop, flatter on the strait side|-|Heaps of space, 2WD access to the campground|Shifting sandbanks
+181|Elliott Heads|Bundaberg|Intermediate|ESE to SE|-|Flatter in the river mouth, chop outside|-|By the foreshore, plenty of room|Moving channels, tidal flow
+182|Ellis Beach|Cairns|Intermediate|SE trades (cross-onshore)|-|Mellow swell, fairly flat inside|High for foiling, low for cruising|Straight off the beach|Rock and reef patches just offshore
+183|Emu Park|Capricorn Coast|Beginner to intermediate|E to SE|-|Small chop, calmer near Fisherman’s Beach|-|Grassy rigging, easy entry|Headlands either side
+184|Forrest Beach|Ingham|Confident beginner to advanced|SE to ESE|-|Shallow close in, small chop further out|-|Long beach, easy to find space|Open and exposed
+185|Front Beach|Bowen|Beginner to advanced|SE to SSE|-|Shallow with small chop, kickers to the south|-|Loads of room right by the car park|Gusty once it swings east
+186|Golden Beach|Caloundra|Beginner to intermediate|NE to SE|-|Butter smooth on the flats|Low to mid|Straight off the Esplanade|Shifting sandbanks and channels
+187|Happy Valley|Caloundra|Intermediate|S to SE (sideshore to cross-onshore)|-|Flat sections, chop and small kickers|Outgoing|Grassed rigging by the park|River mouth flow, other beach users
+188|Hull Heads|Cassowary Coast|Intermediate to advanced|SE to ESE|-|Smooth patches and small kickers|Around the change of tide|Plenty of room to rig|Shifting channels, remote
+189|Inskip Point|Rainbow Beach|Intermediate|SE to ESE|-|Flatter on the inlet side|Around the change of tide|Narrow sandy spit|Currents near the inlet mouth
+190|Keppel Sands|Keppel Bay|Intermediate|ESE to SE|-|Calm with glassy sections|A couple of hours either side of the change|Plenty of room|Long walks at low tide, long way back if you drift
+191|Kings Beach|Bowen|Intermediate|SE trades (cross-onshore)|-|Wide flats and a glassy lagoon|Mid to rising|Easy track straight to the beach|River mouth tidal flow
+192|Kitesurfers Island|Gold Coast Broadwater|Beginner to advanced|SE to NE|-|Butter flat, waist to chest-deep|Incoming|Grassed parks between Biggera Waters and Southport|Anchored boats, submerged pylons, the Seaway channel
+193|Kurrimine Beach|Cassowary Coast|Beginner to intermediate|E to SE trades|April to October|Shallow with light chop|Mid to low|Long, easy beach|Remote
+194|Lake Cootharaba|Noosa|Beginner to intermediate|SE to NE, 12 to 18 knots|-|Huge, shallow and flat|-|Walk out from Boreen Point|Weed beds
+195|Lake Weyba|Noosa|Beginner to intermediate|SE or NE, a bit gusty|-|Butter smooth and shallow|-|Walk your kite out past the trees|Weed beds, gusts off the treeline
+196|Lucinda|Hinchinbrook Channel|Intermediate|E trades, steady|Dry season|Flat water between the sandbars|Mid to low|Wide sandbanks|The jetty
+197|Margate Beach|Redcliffe Peninsula|Beginner to intermediate|E to SE, lighter|-|Gentle chop|Mid|Long, flat beach|Light wind near the shore
+198|Mermaid Beach|Gold Coast|Intermediate to advanced|E to SE (cross-onshore)|-|Beach chop and swell|Mid|Room to launch at mid tide|Shorebreak, rips, gusty close in, swimmers
+199|Midge Point|Between Bowen and Mackay|Beginner to intermediate|ESE to ENE, rarely strong|-|Sheltered with small chop|Mid|Soft sand, narrow at high tide|Tides up to 6 m
+200|Moffat Beach|Caloundra|Intermediate to advanced|SE to ESE (cross-onshore)|-|Open water, bumps and reef edges|Mid|For confident launchers|Reef, wind shadow close in, no beach at high tide
+201|Moore Park Beach|Bundaberg|Intermediate|E to ESE|-|Glassy sections and gentle swell|Mid to outgoing|Long, wide beach|Gusts with too much south, no patrols
+202|Mudjimba Beach|Sunshine Coast|Intermediate|ENE to ESE, softer|-|Small swell and rideable bumps|Mid|Wide sand|Closeout shorebreak, shifting sandbanks
+203|Nineteenth Avenue|Sandgate, Brisbane|Beginner to intermediate|NE to SE|Summer|Flat with light chop|2 to 3 hours either side of high|Seawall and grassy parkland|Mudflats at low tide, lighter wind near the shore
+204|Noosa River Mouth|Noosa|Intermediate to advanced|N to NE|September to January|Butter flat inside, surf outside|Falling|River side if the beach is packed|Ripping current in the channel, boats, swimmers
+205|North Mission Beach|Cassowary Coast|Intermediate|SE trades (side-onshore)|-|Flat to slight chop close in|Mid to high|A quiet patch of beach|Rocks, coral rubble, stingers
+206|Nudgee Beach|Brisbane|Intermediate|E to SE, light|-|Flat, brown and shallow|High|Near the park and footpath|Mudflats, weak wind, airport nearby
+207|Oak Beach|Port Douglas|Intermediate|SE trades|May to September|Flat to lightly textured|Mid to high|Straight off the beach|Coral rubble, shallow patches, lighter wind close in
+208|Pallarenda|Townsville|Beginner to intermediate|E to SE|April to October|Gentle, smooth roll|Mid to high|Ample space|Stingers (November to May), muddy shallows
+209|Palm Cove|Cairns|Intermediate|SE to ESE trades (side-onshore)|May to November|Gentle wind chop|Mid|Southern end of the beach|Swimmers, flagged zones
+210|Peregian Beach|Sunshine Coast|Intermediate to advanced|SE to ESE (side-onshore)|-|Open ocean, ramps and swell|Mid to low|Firm sand with endless room|Dumpy at high tide, surf
+211|Point Vernon|Hervey Bay|Intermediate|ENE to ESE, 10 to 18 knots|-|Fairly flat|About 2 hours either side of high|Small sandy patches between the reef|Rock shelf and reef flats at low tide
+212|Port Douglas|Four Mile Beach|Beginner to advanced|SE trades (side-onshore)|May to October|Smooth, with small ramps|Mid to low|Quieter southern end|Stingers (November to May), crocs, swimmers
+213|Rainbow Beach|Cooloola Coast|Intermediate|SE to E|-|Rolling swell, flat lagoons to the south|Mid|Well south of the flags|Swimmers, exposed open coast
+214|Redcliffe North|Redcliffe Peninsula|Intermediate|E to SE, light to moderate|Spring and summer|Light chop|Mid to high|Small beach pockets, tight in places|Mudflats at low tide, walkers, patchy gusts
+215|Rules Beach|Discovery Coast|Intermediate to advanced|SE (side-onshore)|Spring and early summer|Long, even waves|Mid to outgoing|Firm sandbanks|Remote, minimal phone reception
+216|Sandgate Beach|Brisbane|Beginner to intermediate|N to SE, often gusty|-|Sheltered and flat|Mid to high|Park-backed esplanade|Long shallows at low tide, walkers, swimmers
+217|Sarina Beach|South of Mackay|Intermediate|ESE to SE, 12 to 18 knots|Summer|Wide and shallow, glassy near the river mouth|Mid to high|Open and accessible|Swimmers, long walks at low tide
+218|Scarborough|Redcliffe Peninsula|Intermediate|NW to N, light and patchy|-|Flat along the shoreline|2 hours either side of high|Grassy but tight|Power lines, foot traffic, deep silt
+219|Seaforth|Mackay|Intermediate|SE to E, cleaner at the northern end|-|Mostly flat|Mid|Sweeping beach|Crocs near the estuary, sticky mudflats, gusts
+220|Shearwater|Gold Coast Broadwater|Beginner to intermediate|N, or SE to S|Summer and the shoulder seasons|Flat to lightly rippled|-|Modest space, rig back from the picnic areas|Swimmers, boats
+221|South Mission Beach|Cassowary Coast|Intermediate|E to ENE, light to moderate|-|Calm with small swell|Mid to high|Wide sandy beach|Long sandbanks at low tide, swimmers
+222|St Helens Beach|North of Mackay|Intermediate|ENE to ESE, light|-|Flat in the lee of the mangroves|Mid to high|Narrow, near the campground|Mangroves, floating debris, mud
+223|Sunshine Beach|Noosa|Advanced|E to NE|-|Surf, bump and texture|Mid|Plenty of space from the car park|Heavy shorebreak at low tide, swimmers
+224|Tannum Sands|Gladstone|Beginner to intermediate|E to ENE, 12 to 20 knots|Warmer months|Relaxed and forgiving|Mid to high|Towards the river mouth if it’s busy|Swimmers, flagged areas
+225|The Spit|Gold Coast|Intermediate on the Broadwater, advanced on the ocean side|NE to SE (side-onshore)|-|Punchy ocean chop, calm on the Broadwater|High for the inside channels, low for the beach|Well away from the flags|Seaway current, boats, gusts, swimmers
+226|Tooan Tooan Creek|Hervey Bay|Beginner to intermediate|NE to ESE, light to moderate|-|Flat to lightly rippled|Mid to high|Parklands or the creek mouth|Vast sandbanks at low tide
+227|Toogoom|Fraser Coast|Beginner to intermediate|E to SE (cross-onshore), 10 to 18 knots|-|Knee to waist-deep glass|2 hours either side of mid to high|Straight off the road|The sea goes out hundreds of metres
+228|Toomulla|North of Townsville|Beginner to intermediate|ENE to ESE, 10 to 18 knots|Dry season|Soft and shallow|Mid to high|Wide, empty beach|Muddy shallows, shifting creek mouth, no patrols
+229|Town Beach|Mackay|Beginner to intermediate|SE to SSE (cross-shore to cross-onshore)|Dry season (May to October)|Flat to lightly rippled|Mid to high|Easy, with plenty of space|Long walk-outs at low tide
+230|Victoria Point|Moreton Bay|Beginner to intermediate|E to SE, light to moderate|-|Flat with slight chop|-|Grassy foreshore parks|Shifting sandbanks, park users
+231|Wangetti|Between Palm Cove and Port Douglas|Intermediate to advanced|E to SE, 12 to 18 knots|Dry season (May to September)|Open water|Mid to high|No official access or rigging area|Reefy bottom at low tide, remote
+232|Wellington Point|Moreton Bay|Beginner to intermediate|NE (cleaner), SE is gustier and cross-off|Summer|Flat|Mid to high|Narrow sand or grass near the boat ramp|Long sandflats at low tide, pedestrians, cross-off SE
+233|Woodgate|Between Bundaberg and Hervey Bay|Intermediate|SE to E|Warmer months|Butter flat near Theodolite Creek|2 hours either side of low|Hard-packed sandbars|Shifting sandbanks near the creek mouth
+234|Woorim|Bribie Island|Intermediate|N to S, summer seabreezes are best|Summer|Bump and jump|-|Open grassy rigging|Swimmers, patrol flags, gusts
+235|Yaroomba Beach|Sunshine Coast|Intermediate to advanced|SE to E (onshore)|Warmer months|Open coast with shore breaks|-|Easy access|Exposed, gusts and lulls, flagged zones
+236|Yeppoon|Capricorn Coast|Intermediate|E, ENE and SE|All year|Flat near shore, wind bumps further out|Low for a hard sand launch|Long sandy beach|Submerged rocks near the creeks, stingers, crocs
+237|Yorkeys Knob|Cairns|Beginner to advanced|SE trades (side-onshore), 15 to 20 knots|May to November|Flatter close in, chop outside|Mid to low|Plenty of space, easy launch|Crocs near the creek mouth, lessons upwind, gusts
+238|Yule Point|Port Douglas|Intermediate|S to SE trades (cross-onshore)|Dry season (May to November)|Glassy, waist-deep flats|Mid, rising|Narrow at high tide|Crocs, reef, wind hole near the river mouth
+239|Burrum Heads|Hervey Bay|Beginner to intermediate|SE to E (cross-onshore)|-|Glassy sections over the sandbars|Mid to high, incoming|Easy, with a light wind shadow close in|Sticky flats at low tide
+240|Hervey Bay|Urangan|Beginner to intermediate|E to SE (sideshore)|-|Shallow and glassy|Lower half of the tide|Off the beach near the pier|The pier, vast sand flats

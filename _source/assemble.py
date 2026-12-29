@@ -47,6 +47,7 @@ def load(sts):
       o['Skill']=skill;assert 'Wind' in o and 'Hazards' in o,(pid,name,o)
       p=[*p];
       if pid=='121': p[3],p[4]=DIR['kennet-river']  # its map pin sits at Skenes Creek
+      if pid=='691': p[3],p[4]=DIR['coorong-lookout']  # people go to the lookout, map pin is where it was filmed
       ph=PH[pid];n=ph['photos'][:2]
       if pid=='15': n=[ph['photos'][0],ph['photos'][2]]
       g=clean(G[v][1],name)

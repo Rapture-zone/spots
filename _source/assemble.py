@@ -44,7 +44,7 @@ def load(sts):
       for k,val in zip(['Wind','Season','Water','Ideal tide','Launch space','Hazards'],f[4:]):
         if val.strip()=='-': o.pop(k,None)
         elif val.strip(): o[k]=val.strip()
-      o['Skill']=skill;assert ('Wind' in o or pid=='153') and 'Hazards' in o,(pid,name,o)
+      o['Skill']=skill;assert 'Wind' in o and 'Hazards' in o,(pid,name,o)
       p=[*p];
       if pid=='121': p[3],p[4]=DIR['kennet-river']  # its map pin sits at Skenes Creek
       ph=PH[pid];n=ph['photos'][:2]

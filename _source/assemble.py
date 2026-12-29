@@ -7,7 +7,7 @@ PIN={p[0]:p for p in pins}
 VID=json.load(open('videos.json'))   # pin -> video id
 DIR={a:(float(b),float(c)) for a,b,c in (x.split(',') for x in open('dirs.txt').read().split())}
 BADDIR={'dwyers-leap','dunes-beach','sandys-ladder'}
-slug=lambda n:re.sub(r'[^a-z0-9]+','-',re.sub(r"['’]",'',n.lower())).strip('-')
+slug=lambda n:'kennet-river' if n=='Kennett River' else re.sub(r'[^a-z0-9]+','-',re.sub(r"['’]",'',n.lower())).strip('-')
 from match import nz
 OP={}
 _km=lambda a,b:math.hypot((a[0]-b[0])*111.2,(a[1]-b[1])*111.2*math.cos(math.radians(a[0])))

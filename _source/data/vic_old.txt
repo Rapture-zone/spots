@@ -16,7 +16,7 @@
 @fitzroy-river-mouth|Fitzroy River Mouth|Between Portland and Port Fairy|Advanced
 @killarney-lagoon|Killarney Lagoon|Port Fairy|Beginner to intermediate
 @lorne|Lorne|Great Ocean Road|Intermediate to advanced
-@kennet-river|Kennet River|Great Ocean Road|Not recommended for kiting
+@kennet-river|Kennett River|Great Ocean Road|Not recommended for kiting
 @marengo|Marengo|Apollo Bay|Intermediate
 @nuns-beach|Nuns Beach|Portland|Intermediate to advanced
 @moggs-creek|Moggs Creek|Great Ocean Road|Intermediate

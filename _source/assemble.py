@@ -18,6 +18,7 @@ def op(s):
   return MAN.get(s) or min((p for p in pins if p[2] in('South Australia','Victoria')),key=lambda p:_km((float(p[3]),float(p[4])),DIR[s]))[0]
 K=['Wind','Season','Water','Skill','Ideal tide','Launch space','Hazards']
 def clean(t,title):
+  t=re.sub(r'\bbear the wrath','bear the wrath',t)
   ps=[re.sub(r'\s+',' ',x).strip() for x in re.split(r'\n+',t)];ps=[x for x in ps if x]
   if ps and len(ps[0])<90 and not re.match(r'(Welcome|Just|Tucked|Sitting)\b',ps[0]) and not re.search(r'[.!?]$',ps[0]): ps=ps[1:]
   out=[]

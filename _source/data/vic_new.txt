@@ -17,7 +17,7 @@
 382|Rye Ocean Beach|Mornington Peninsula|Advanced|SE or W (cross-onshore), wait for 20 knots or more|-|Ocean swell over reef and sandbars|-|A clear patch up the sand from the car park|Rock shelves, hard rips
 383|Gunnamatta Beach|Mornington Peninsula|Advanced|SE or NW (cross-shore), W (cross-onshore)|-|High energy surf, close to 2 m|Mid to high|In front of the car parks, past the surf club|Strong rips, solid shorebreak, reefs at both ends
 384|West Head|Flinders|Intermediate at the yacht club, advanced around the point|NE to SE|-|Clear water over reef, waves around the point|Mid to high|Sand beside the Flinders Yacht Club|Shallow reef, moorings, boats, shifty wind under the cliffs
-385|Point Leo Cove|Mornington Peninsula|Intermediate|E to SE (cross-shore)|Hot summer arvos|Small, friendly waves and chop|Mid to high|Plenty of soft sand|Reef flats at low tide, busy summer weekends
+385|Point Leo Cove|Mornington Peninsula|Intermediate to advanced|SE to SW, E works too|Summer afternoons|Reef breaks out front, shallow flat section inside|-|On the sand between the rock platforms, clear of the flags|Reefs and platforms shallow at low tide, surfers, offshore northerlies
 387|Somers|Western Port|Intermediate|E or SW|-|Small choppy wind waves|Mid|Away from the yacht club|Offshore northerlies, reef flats at low, steep beach at high
 388|Balnarring Beach|Western Port|Beginner to intermediate|SW (cross-onshore)|Summer arvos|Glassy inside at low tide, small waves off the reef|Low for flat water|Long sandy main beach, further along from the families|Hidden rocks at mid tide, moored boats
 389|Ricketts Point|Beaumaris, Melbourne|Intermediate to advanced|S to SW north of the point, E to SE south of it|-|Flatter behind the reef, waves on the south side|High|Beside the Tea House, or the end of Dalgetty Road|Reef, a long way to the next beach if you drift past the point
@@ -52,7 +52,7 @@
 418|Port Albert|Nooramunga|Intermediate to advanced|E, often over 30 knots|Summer|Channels and banks|Higher tides, some channels run dry|From town, the best banks need a boat|Strong currents, channels drying out, sharks
 419|Manns Beach|Nooramunga|Intermediate|E|-|Acres of shallow flat water|Top half of the tide|Beside the jetty and boat ramp|Drains fast, seagrass, boat channels
 421|Woodside Beach|Ninety Mile Beach|Intermediate to advanced|NE or SW (cross-shore), E or S (cross-onshore)|-|Shore break and a few fun peaks|-|Wide, gently sloping beach|Rips after a big swell, offshore W to N, swimmers
-422|Seaspray|Ninety Mile Beach|Intermediate to advanced|E (cross-shore)|Summer|Short, punchy shore dumpers and chop|-|Wide sand at the creek end of town|Shore dump, side-off SW, creek mouth
+422|Seaspray|Ninety Mile Beach|Intermediate to advanced|S to E, SW or NE along the beach|-|Waves around 1.4 m|-|On the sand by the car park near the creek mouth|Solid shore break, cross-offshore westerlies, swimmers and flags
 423|Glomar Beach|Ninety Mile Beach|Intermediate to advanced|E (cross-shore)|Summer|Beach break with shifting gutters|-|Tracks through the dunes|Side-off SW, shifting gutters, nobody around
 424|Golden Beach|Ninety Mile Beach|Intermediate to advanced|E (cross-shore)|Summer|A touch calmer than Seaspray|-|Sand in either direction|Rips, side-off SW, the Trinculo wreck
 425|Loch Sport|Lake Victoria, Gippsland Lakes|Intermediate|Sea breeze, and NW to W|Summer|Flat lake water|-|A small bay with a clear run out|Rock groynes, jetties, marina, no-boating area
@@ -83,3 +83,5 @@
 450|Mallacoota Foreshore|Mallacoota|Intermediate|Sea breeze|Summer|Flat behind the sandbar|Mid to high|In town, by the camping ground|Oyster shells, power lines, sandbars, the run-out at the mouth
 451|Schnapper Point|Karbeethong, Mallacoota|Intermediate|SW|-|Flat lake water|-|Quiet and grassy, near the jetty|Patchy wind near the trees, strong tide at the mouth
 452|Bastion Point|Mallacoota|Intermediate inside the entrance, advanced on the bar|NE (onshore)|Summer|Flat inside, waves on the bar|Incoming|Sand flats inside the entrance|Hard current, offshore SW, boats, swimmers
+386|Point Leo|Mornington Peninsula|Intermediate|NE to SE|Warmer months|Flat to choppy|-|Open sand north of the boat ramp|Reef flats and rocks at the southern end, boats, gusty S, offshore westerlies
+420|McLoughlins Beach|Nooramunga|Intermediate|SW to W, S or E|Autumn and spring|Flat, sheltered tidal channel|Around the higher part of the tide|On the foreshore beside the jetty|Flats drain a long way at low tide, jetty and anglers

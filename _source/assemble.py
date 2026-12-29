@@ -55,7 +55,7 @@ def load(sts):
       g=clean(G[v][1],name)
       for a,b in FIX.get(pid,[]):
         assert any(a in x for x in g),(name,a);g=[x.replace(a,b).strip() for x in g];g=[x for x in g if x]
-      d=dict(pid=pid,st=st,state=ST[st],name=name,slug=slug(name),area=area,lat=float(p[3]),lon=float(p[4]),video=v,
+      d=dict(pid=pid,st=st,state=ST[st],name=name,slug=slug(name),area=area,lat=float(p[3]),lon=float(p[4]),video=None if v.startswith('nv-') else v,
         facts={k:o[k] for k in K if k in o},guide=g,src=[(ph['st'],x) for x in n],
         photos=[f'{slug(name)}-{i}.jpg' for i in range(1,len(n)+1)],full=[f"https://rapture-zone.github.io/{REPO[ph['st']]}/{ph['st']}/{x}" for x in n])
       if old and old[0] in DIR and old[0] not in BADDIR: d['directions']=DIR[old[0]]

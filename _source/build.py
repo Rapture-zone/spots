@@ -60,10 +60,11 @@ def page(s):
   alt=lambda i:e(f"{s['name']} from the air, photo {i}")
   vid=(f'<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/{s["video"]}" title="{e(t)} video" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' if LIVE else
    f'<a class="frame" href="{yt}"><img src="{s["photos"][0]}" alt=""><span>▶ Watch on YouTube (plays right here on the real site)</span></a>')
+  vs=(wave(SLATE,ORANGE)+f'<section class="vid"><div class="in">{vid}</div></section>\n'+wave(ORANGE,NAVY)) if s['video'] else wave(SLATE,NAVY)  # photo-only spots skip the video
   wind=(f'<div class="box"><div data-windywidget="forecast" data-thememode="white" data-tempunit="C" data-windunit="knots" data-lat="{s["lat"]}" data-lng="{s["lon"]}" data-appid="widgets_e5d5d8662b"></div></div><script async src="https://windy.app/widgets-code/forecast/windy_forecast_async.js"></script>' if LIVE else
    '<div class="box">Your live Windy.app forecast sits here on the real site. Previews can’t load it.</div>')
   return f'''<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><title>{e(s['name'])} kite spot guide</title>
-<meta name="claude:search" content="Kite spot guide page for {e(t)}, {e(s['state'])}: quick facts, aerial photos, video, wind forecast, written guide and nearby spots. A sample of the shared template for the Kiting Spots website.">
+<meta name="claude:search" content="Kite spot guide page for {e(t)}, {e(s['state'])}: quick facts, aerial photos,{' video,' if s['video'] else ''} wind forecast, written guide and nearby spots. A sample of the shared template for the Kiting Spots website.">
 <meta name="description" content="{e(s['guide'][0][:150])}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://spots.kitingspots.com/{s['st']}/{s['slug']}/"><meta property="og:title" content="{e(s['name'])} kite spot guide"><meta property="og:image" content="https://spots.kitingspots.com/{s['st']}/{s['slug']}/{s['photos'][0]}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap"><style>{CSS}</style></head><body>
@@ -72,8 +73,7 @@ def page(s):
 <dl>{''.join(f'<div><dt>{SKILL if k=='Skill' else e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in s['facts'].items())}</dl>
 <a class="btn" data-map="{at}" data-name="{e(s['name'])}" href="https://www.google.com/maps/search/?api=1&amp;query={at}">Get directions</a></div></section>
 {wave(CREAM,SLATE)}<section class="pics"><div class="in">{''.join(f'<img data-full="{s['full'][i-1] if LIVE else p.replace('.jpg','-full.jpg')}" src="{p}" alt="{alt(i)}">' for i,p in enumerate(s['photos'],1))}</div></section>
-{wave(SLATE,ORANGE)}<section class="vid"><div class="in">{vid}</div></section>
-{wave(ORANGE,NAVY)}<section class="wind"><div class="in"><h2>Forecast</h2>{wind}</div></section>
+{vs}<section class="wind"><div class="in"><h2>Forecast</h2>{wind}</div></section>
 {wave(NAVY,CREAM)}<section class="guide"><div class="in"><h2>The guide</h2>{''.join(f'<p>{e(p)}</p>' for p in s['guide'])}
 {near(s)}
 <div class="go"><a class="btn" data-map="{at}" data-name="{e(s['name'])}" href="https://www.google.com/maps/search/?api=1&amp;query={at}">Get directions</a></div></div></section></main>

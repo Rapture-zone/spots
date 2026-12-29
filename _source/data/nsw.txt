@@ -1,0 +1,205 @@
+241|Bay Cliff|Wonboyn, Far South Coast|Intermediate to advanced|NE to S|Summer for the NE|1 to 1.5 m waves|-|South of the cliff at the lake entrance|Offshore northerlies, 4WD track, very remote
+242|Brierly Point|Twofold Bay|Intermediate to advanced|N to E|Summer|Waves over the river shoals|Mid to low|Tight sand spit, float your gear over|Deep river channel, steep shorebreak, no patrol
+243|Northcote Point|Twofold Bay|Intermediate|NE (cross-onshore)|Summer|Flat to light chop|-|Open sand just south of the inlet|River current after rain, shifting bars, gusty northerlies
+244|Aslings Beach|Eden|Intermediate|NE to S|Summer for the NE|1 to 1.5 m waves in a southerly swell|-|Plenty of sand, clear of the flags|Rock pool and cliffs to the south, rocks at the lake mouth
+245|Quondola Point|Beowa National Park|Intermediate to advanced|NE (cross-onshore)|Summer|Surf with a shorebreak|-|On the sand, short walk from the car park|Remote, no patrol, shorebreak
+246|Pambula Beach|Sapphire Coast|Intermediate to advanced|NE (cross-onshore)|Spring and summer|Lively beach break|-|A good way north of the surf club|Rocks downwind, rips, swimmers
+247|Merimbula Main Beach|Sapphire Coast|Beginner to advanced|NE, or SE to S|October to April|Small, playful waves|-|Sand just south of the entrance|Rips, current through the entrance, rocks across the channel
+248|Short Point|Merimbula|Intermediate to advanced|NE (cross-onshore), often around 20 knots|Summer|Choppy, punchy waves|-|Clear of the patrolled southern corner|Permanent rips, rocks around the point
+249|Tura Beach|North of Merimbula|Intermediate to advanced|NE (cross-onshore)|Summer|About 1.5 m waves|-|Up the beach where it straightens out|Rocks and reef downwind, rips
+250|Wallagoot|Bournda National Park|Intermediate to advanced|NE (cross-shore)|Spring and summer|Solid swell|-|On the sand, a bit south of the corner|Rips, no patrol, nesting terns
+251|Tathra Beach|Mogareeka|Intermediate|NE, or S|Summer for the NE|1.5 m waves outside, flat in the river mouth|-|From the Lions Park, over the dunes|Current through the mouth, rips, swimmers, boats
+252|Gillards Beach|Mimosa Rocks National Park|Intermediate to advanced|NE or S (cross-shore)|Summer for the NE|About head-high|-|Halfway along by the campground|Rips along the whole beach, no patrol
+253|Picnic Point Ocean|Mimosa Rocks National Park|Intermediate to advanced|NE on the south beach, S on the north beach|Summer for the NE|-|Mid to low|Small beaches, steps down from the campground|Rocks at both ends, reef, remote
+254|Aragunna|Mimosa Rocks National Park|Intermediate to advanced|NE to S|Summer for the NE|Beach break|-|Away from the rocks at the steps|Short beach, rips, no lifeguards
+255|Bunga Beach|South of Bermagui|Intermediate to advanced|NE (cross-onshore), or S|Summer|Punchy shorebreak|-|Northern end by the lagoon mouth|Permanent rips at both rocky ends, cobbles mid-beach
+256|Three Brothers|Baragoot Beach|Intermediate to advanced|NE (cross-shore)|Summer|Exposed beach break|-|South side of Baragoot Lake|Lake entrance when it’s open, no patrol, remote
+257|Beares Beach|Bermagui|Intermediate to advanced|NE, or SE to S|Summer for the NE|Beach and reef breaks|-|Blue Head end, away from the rocks|Jagged rocks downwind, strong rips, dogs
+258|Bermagui|River mouth|Intermediate|E to S, NE is gusty and cross-offshore|Summer for the NE|Flat over shallow sandbanks|High|Sand on the northern shore|Boats, strong tidal flow, grounding as the tide drops
+259|Ingenia Wallaga Lake|Wallaga Lake|Intermediate|W to SW|Winter|Flat lake|-|Grass by the ramp, drift launch|Trees, water skiers, weed, offshore NE
+260|Honeysuckles|Wallaga Lake entrance|Beginner to intermediate inside, intermediate on the ocean side|NE, or SE|Summer|Flat over the shoals, surf outside|-|Sand near the entrance, clear of the rocks|Strong flow when the entrance is open, rips
+261|Mystery Bay|Tilba|Advanced|NE, close to onshore|Summer|Messy kickers over the reef|-|Sand or grass by the boat ramp|Shallow rocks and reef everywhere, no patrol
+262|Loader Beach|South of Narooma|Intermediate|NE or SE, or S|Spring and summer|Shorebreak|-|Wide sand near the lake mouth|Reef and rock shelves at both ends, remote
+263|Handkerchief Beach|Narooma|Intermediate|NE, or SE|Summer|Waves out the back|-|Sand by the picnic area, walk up a bit|Lake channel runs hard, rocks at the southern end
+264|Bar Beach|Narooma|Intermediate to advanced|NE to SE|Summer|Punchy beach break|-|Toward the middle of the beach|Training wall downwind, boats on the bar, strong tide
+265|Dalmeny|Narooma|Intermediate to advanced|NE (cross-onshore)|Summer|Around 1.5 m of swell|-|North of the lake mouth|Headland rocks downwind, reef in the surf, swimmers
+266|Brou Beach|Dalmeny|Intermediate to advanced|NE, or SE|Summer|Hard shorebreak, flats at the lake|Low, no beach at high tide|Sand near the lake mouth|Steep beach, strong surge
+267|Tuross Main Beach|Tuross Head|Advanced in the NE, intermediate in a southerly|SE to S|-|Flat behind the entrance spit|2 hours either side of high or low|Small beach, clear of the swimmers|Strong entrance currents, gusty offshore NE
+268|Tuross Head|Coila Bar|Intermediate|NE or SE, 15 to 30 knots|-|Solid surf outside, flat on Coila Lake|-|Grass by the sports oval for the lake|Rips, permanent rip off the bar, nesting birds
+269|Bingi Bingi Point|Eurobodalla National Park|Intermediate to advanced|NE (cross-shore), or S|Summer|Consistent surf|-|Down the sand, clear of the point|Strong rips, no patrol
+270|Congo|South of Moruya|Intermediate to advanced|NE, or S|October to autumn|Around 1.5 m waves|Low|Near the campground, gusty close in|Rips, rocks at the ends, no beach at high tide
+271|Moruya South Head|Moruya|Intermediate to advanced|NE (cross-onshore)|Summer|1 to 1.5 m waves, smaller to the south|-|South of the surf club|Sharks, swimmers, headland upwind
+272|Moruya North Head|Moruya|Intermediate, advanced near the wall|NE (cross-onshore)|Summer|Softer waves|Low, incoming|Small spot, crowded with six kites|Breakwall downwind, wind lull, boat channel
+273|Broulee Island|Broulee|Beginner to advanced|NE (cross-onshore)|October to April|Small in the island’s lee, around a metre mid-beach|-|Heaps of room on Broulee Beach|Rocks in the south cove, the spit can break through
+274|Tomakin|Tomaga River|Intermediate|S to SE, or NE|-|Swell out front, sand flats inside|Around the change of tide|Small spot|Strong tide through the mouth, patchy near the trees
+275|Batehaven|Batemans Bay|Intermediate|NE to SE|Summer for the NE|Flat inside the bay|-|Corrigans Beach, well north of the rocks|Families, jetskis, Snapper Island reef
+276|Long Beach|Batemans Bay|Intermediate|E to S|-|Fairly smooth|-|Grass strip, rig on the sand|Rock ledges and reef at both ends, swimmers
+277|South Durras|Murramarang|Intermediate|NNE to NE|October to May|Small to medium surf|Mid to low|Sandy, skinny at high tide|Rips, no patrol, scrub close behind
+278|Pretty Beach|Murramarang National Park|Intermediate|S (cross-onshore)|-|Flats and reef kickers|-|Tight, 200 m beach|Rocks at both ends, permanent rip, gusty NE
+279|Shelly Beach Kioloa|Kioloa|Intermediate|NE (cross-onshore), or S|Summer for the NE|A bit over a metre|-|South end, over the low dune|Rips against the rocks at both ends
+280|Bawley Point|South Coast|Advanced|NE at Bawley Beach, S at Cormorant Beach|Summer for the NE|Big swell over reef|-|No safe place to rig on the point|Rock platform and reef everywhere, tiny beaches
+281|Crampton Island|Lake Tabourie|Intermediate to advanced|NE to SE, gusty|-|Reef lefts and rights|Low to walk out to the island|Near the lake mouth|Channel fills at high tide, reef
+282|Dolphin Point|Burrill Lake|Intermediate to advanced|NE (cross-onshore)|Summer|Sandbanks inside, surf outside|High|Wide sand on the Burrill Beach side|Dangerous entrance rips, swimmers, rock shelves
+283|Mollymook|Ulladulla|Confident beginner to advanced|NE or SE|Spring and summer|Waves along most of the beach|-|Middle or north, clear of the flags|Rips, submerged rocks at low tide
+284|Narrawallee|Mollymook|Intermediate|NE to SE|Summer|Mellow, peeling waves|Mid to low|Open sand below the picnic area|Rocks in the southern surf, permanent rip to the north
+285|Conjola|Green Island|Advanced at the island, intermediate at the spit|NE at the island, SE to S at the spit|-|Reef break outside, flats at the spit|-|The sandy spit, clear of the lake mouth|Offshore wind at the island, rips, rocks, surfers
+286|Inyadda Beach|Manyana|Intermediate to advanced|S to E|-|Swell magnet, smaller at this end|-|Big, spacious beach near the creek|Rips, reef off Inyadda Point
+287|Washerwomans|Bendalong|Intermediate|NE|Summer|Flat close in, rollers further out|-|Rig near the reserve, trees behind|Reef off the boat ramp, dogs, limited room
+288|Cudmirrah Beach|Sussex Inlet|Intermediate to advanced|NE (cross-shore), or S|Summer for the NE|Exposed surf|-|North of the reef point and lake mouth|Rips, rocks downwind, shorebreak
+289|Swan Lake|Cudmirrah|Beginner to intermediate|N to W|Winter for the westerlies|Flat and shallow enough to stand|-|Sand by the point|Weed beds, sailing boats, swimmers
+290|Paradise Beach|St Georges Basin|Intermediate|SW to NW|Winter|Flat close in, chop further out|-|Tight, drift launch through the trees|Trees at the water, rock and weed
+291|Sanctuary Point|St Georges Basin|Intermediate|S to SE, NE works too|-|Clean, flat and shallow|-|Rig on the grass, launch in the water|Trees close by, weed, sandbars
+292|St Georges Flats|St Georges Basin|Intermediate|N to NE|Summer|Flat over the shallows|-|Gap in the trees, drift launch|Trees, seagrass, a long way from help
+293|Bherwherre Beach|Wreck Bay|Intermediate to advanced|NE to SW|Summer for the NE|Powerful surf, 1.5 m plus|-|Gravel road access or walk from the inlet|Up to 30 rips, no patrol, inlet channel
+294|Cave Beach|Booderee National Park|Advanced|SE to S, or E|All year|Beach break and a reef|Low, no beach at high tide|1 km walk in|Permanent rips, rocks, offshore NE, no patrol
+295|Murrays Beach|Booderee National Park|Intermediate to advanced|NE (cross-onshore)|-|Clear water|Low, tight at high tide|Open sand, clear of swimmers|Rock platforms, boat ramp, offshore southerlies
+296|Greenpatch|Jervis Bay|Intermediate|NE (cross-onshore)|Summer|Clear bay water|-|Small beach by the creek bridge|Families, rocks near Bristol Point
+297|Hyams Beach|Jervis Bay|Intermediate|NE or SE|Summer for the NE|Flat-ish and turquoise|-|Southern end near the creek|Crowds, deep quickly, wind shadows close in
+298|Nelsons Beach|Vincentia, Jervis Bay|Intermediate|NE (cross-onshore), or SE|Summer|Flat to light chop over sand|-|Grass at the reserve, then walk to clean air|Seagrass, rocks at the southern end
+299|Moona Moona Beach|Huskisson, Jervis Bay|Beginner to advanced|NE (cross-onshore), or SE|Summer|Wind chop, no surf|-|Sand just south of the creek|Rock shelf off the creek, swimmers
+300|Myola Kite Beach|Jervis Bay|Beginner to advanced|NE (cross-shore)|Summer|Flat to light chop|Low for more room|Open sand, well upwind of the spit|Breakwall, boat channel and moorings downwind
+301|Callala Beach|Jervis Bay|Intermediate|NE, or S|Late spring and summer|Small swell, dumping waves in a southerly|-|Grass at Callala Beach Road or the hall|Wind shadow at the northern end, houses behind
+302|Callala Bay|Jervis Bay|Intermediate|SW to SE|All year|Flat inside the reef, swell outside|Low to half tide|Boat ramp or sand by the sailing club|Reef at the creek mouth, moorings, wind shadow in a NE
+303|Currarong|Beecroft Peninsula|Intermediate|NE (cross-onshore)|Summer|Small and friendly|-|Sand west of the creek|Fishing boats, swimmers, gusty in an E or SE
+304|Kinghorne Point|Culburra|Intermediate|NE or SE, or S|Summer for the NE|Peaking waves near the point|-|Sand by the car park|Rock platform downwind in a NE, rips
+305|Culburra Beach|Lake Wollumboola|Intermediate|NE to SE|Summer for the NE|Surf out front, flat lake behind|-|North side of the lagoon entrance|Rips, gusts close in, offshore NE on the lake
+306|Crookhaven Beach|Culburra|Intermediate to advanced|NE or SE|Summer for the NE|Around 1.5 m waves|-|South of the flags|Strong permanent rip, rocks under the heads
+307|Shoalhaven Heads|Seven Mile Beach|Intermediate to advanced|NE (cross-onshore)|Summer|Surf outside, flat in the river|-|Grass by the river or the sand|Strong currents, heavy shorebreak, sharks
+308|Gerroa|Seven Mile Beach|Intermediate to advanced|NE, often past 30 knots, or SW|Summer|Flat between rolling waves|Low|Sand spit at the river mouth|Gusty cross-offshore NE, currents, shorebreak
+309|Werri Beach|Gerringong|Intermediate to advanced|N to NE|-|Waves off each headland|-|Middle of the beach by the pines|Rocks and pool downwind, shorebreak
+310|Minnamurra|Mystics, Kiama|Intermediate|NE, or SE|Spring and summer|Small waves, flat in the river|High for the river side|Open sand or grass from Killalea|River current beside the rocks, surfers, swimmers
+311|Kanahooka|Lake Illawarra|Intermediate|NE or SE|Summer for the NE|Bumpy chop, deeper water|-|Grass at the point, booties help|Rocky edge, boat ramp, offshore westerlies
+312|Shellharbour|North Beach|Intermediate to advanced|NE (cross-onshore)|Summer|Punchy, around 1.4 m|-|Northern half by Junction Road|Six to eight rips, rocks at both ends
+313|Windang|Warilla Beach|Intermediate|NE (cross-shore)|Summer|Smaller waves behind the island|-|Park behind the dunes, launch south of the island|Gusts in the lee, lake entrance current, crowds
+314|Port Kembla|Wollongong|Intermediate to advanced|NE or S (cross-shore)|-|Punchy waves|-|South of the pool and patrol area|Strong rips, gusty close in
+315|Primbee|Lake Illawarra|Beginner to intermediate, advanced in a westerly|S to SSW|-|Flat, knee to waist-deep|-|Small and tight, trees around|Trees, strong westerlies, gusty NE
+316|Wollongong City Beach|Wollongong|Intermediate|S, or NE well down the beach|Summer for the NE|Beach break|-|South past the surf club and flags|Rips, rock groyne, crowds
+317|Wollongong North|Stuart Park|Intermediate to advanced|S to SSE|-|Waves and ramps|-|Sand north of the creek mouth|Hidden rock shelves, permanent rip, swimmers
+318|Towradgi Beach|Wollongong|Intermediate|NE, or S|Summer for the NE|Around 1.5 m waves|-|Grass near the rock pool|Reef and pool rocks, rips, swim zones
+319|Bellambi|Wollongong|Intermediate|N to E|Summer|Protected inside the point|-|Sand just north of the breakwall|Breakwall, boats, rocks along the point
+320|Sandon Point|Bulli|Intermediate|NE, or S|-|A metre at the north, smoother to the south|-|Grass on the reserve, south of the flags|Reef off Waniora Point, surfers
+321|Thirroul|Northern Illawarra|Intermediate|NE (cross-shore)|Summer|Waves|Low for more room|Grass reserve, north end|Rips, swimmers and the pool
+322|Sharkies|Coledale|Advanced|NE or S|-|Surf|Low for more sand|Narrow, small car park|Rocks, strong rips, no patrol
+323|Scarborough|Northern Illawarra|Intermediate to advanced|NE to E|-|Around 1.4 m, reef breaks|-|Tight, middle of the beach|Rock platforms at both ends, rips
+324|Stanwell Park|Northern Illawarra|Intermediate to advanced|NE, only when nobody’s flying|-|Open surf|-|Clear of the glider landing area|Hang gliders and paragliders landing, strong rips
+325|Garie Beach|Royal National Park|Advanced|NE, or S|-|Heavy shorebreak|-|Up the sand toward the middle|Wind shadows, rips, surfers
+326|Cronulla|Wanda Beach|Intermediate to advanced|S to SE, or NE|-|Waves, flatter toward Greenhills|-|Well north of the flags|Strong rips, crowds, surfers
+327|Boat Harbour|Kurnell|Intermediate|SW to W, or S|Winter|Flat inside the reef|-|4WD or a 200 m walk|Reef, currents, vehicles on the sand
+328|Kurnell|Botany Bay|Intermediate|NE in summer, NW in winter|Summer and winter|Choppy-flat|-|Tiny, between the rock groynes|Oyster-covered groynes, powerlines, southerly changes
+329|Dolls Point|Botany Bay|Intermediate to advanced|NE (cross-shore), SE to SW|Summer|Flat|When the tide runs against the wind|Short beach, get an assisted launch|Strong river current, trees, powerlines, crowds
+330|Kite Beach Sydney|Monterey, Botany Bay|Beginner to advanced|NE, or SE to S|Summer|Flat|-|Long but busy launch|Airport limits, crowds, rock groynes, trees
+331|Yarra Point|Yarra Bay, Botany Bay|Intermediate|S to W|Winter fronts and southerly changes|Choppy bump and jump|-|Sand just north of the groyne|Port wall downwind, shipping channel
+332|Manly Beach|Sydney|Not recommended (kiting is banned while the flags are up)|NE (cross-onshore)|Summer evenings|Surf|-|Only once the flags are down|Strong rips, crowds, trees, sudden offshore wind
+333|Curl Curl|Sydney|Advanced|SSE to E|-|Top surfing beach|-|Open sand, away from the flags|Rips, powerlines, crowds, unpredictable wind
+334|Long Reef Beach|Sydney|Intermediate to advanced|S to SSW, NE is gusty|All year|Big surf in a swell|-|Open sand around the lagoon entrance|Strong rips, swimmers, cliffs downwind in a NE
+335|Long Reef Headland|Fishermans Beach, Sydney|Intermediate to advanced|N to NE|Spring and summer|Flat-ish chop|High half of the tide|Tiny beach by the boat ramp|Rocks in the first 75 m, trees, limited room
+336|Narrabeen|Sydney|Intermediate to advanced|NE to SE|Spring and summer|Short, punchy waves|-|South of the flags, plenty of sand|Big shorebreak, current, no-kite zone at North Narrabeen
+337|Bongin Bongin|Mona Vale|Advanced|E to ESE|-|Small reef break|Low, no beach at high tide|Very little safe room|Rocks, strong shorebreak, no lifeguards
+338|Newport Beach|Sydney|Advanced|NE (cross-onshore)|Summer|Serious waves|-|Narrow and steep, get a hand|Reef, permanent rips, shorebreak, swimmers
+339|North Palm Beach|Sydney|Intermediate to advanced|NE to ESE|Spring and summer|Waves and a punchy shorebreak|-|Open space at the northern end|Strong permanent rip, crowds, no kiting inside Pittwater
+340|Umina Beach|Central Coast|Intermediate|SSW to SSE|Summer changes and spring fronts|Small waves and flat patches|Low|Well away from the flags|Gusty westerlies, strong tide in the channel, swimmers
+341|Copacabana|Central Coast|Intermediate to advanced|S, or SE|-|About 1.5 m waves|-|Open sand south of the flags|Gusty NE off the headland, permanent rip
+342|Avoca Beach Cove|Central Coast|Advanced|S (cross-onshore)|-|Excellent surf|-|Not much room, houses behind|Gusty NE, rips, surfers and swimmers
+343|Terrigal Beach|Central Coast|Intermediate to advanced|NE (cross-onshore)|Summer|Surf, bigger to the north|-|North end by the lagoon|Rips, shorebreak, swimmers
+344|Forresters Beach|Central Coast|Intermediate to advanced|NE (cross-onshore)|Summer|Reef waves out the back|-|Middle of a narrow, steep beach|Shallow reef at low tide, rocks downwind
+345|Chittaway Point|Tuggerah Lake|Beginner to intermediate|NE to SE|-|Flat, stand up almost everywhere|-|Few good spots, walk out before launching|Trees along the shore, mud and weed
+346|Toowoon|Central Coast|Intermediate|S (cross-shore)|-|Flat inside, waves past the point|-|Clear of the surf club and flags|Reefs, swimmers, no-go zone in the southern corner
+347|Picnic Point|The Entrance|Intermediate|SW to W, gusty|Winter|Butter flat|Mid to high|Reserve grass, slippery when wet|Deep channel with tidal flow, gusts
+348|The Entrance|Central Coast|Intermediate|SE to ESE|-|Flat over shallow sand bars|Around the change of tide|Sand on the spit, away from people|Hard-running current, swimmers
+349|Soldiers|Norah Head|Intermediate to advanced|NE (cross-shore)|Summer|Proper waves|-|Down the beach from the car park|Strong currents, permanent rip, rocks, surfers
+350|Toukley|Canton Beach, Tuggerah Lake|Beginner to intermediate|S to W|Winter|Flat and shallow|-|Tight, get a hand to launch|Powerlines, trees and road, weed
+351|Cabbage Tree|Norah Head|Beginner to advanced (beginners inside the reef)|NE to E|Summer|Flat inside the reef, waves outside|Mid to high|Well clear of the flags|Reef at low tide, crowds
+352|Red Ochre Beach|Munmorah|Intermediate to advanced|NE (cross-shore), or SE|Summer for the NE|Around 1.6 m waves|-|Clear of the rocks|Large rips, permanent rip, remote
+353|Moonee Beach Cove|Catherine Hill Bay|Intermediate to advanced|NE (cross-onshore)|Summer|Punchy waves|-|Walk south to cleaner air|Rocks and reef, rip off the headland, no patrol
+354|Spoon Rock|Caves Beach|Intermediate|SE|-|Flat behind the rock wall|-|Small, walk in|Rocks at both ends, breakwater
+355|Myuna Bay|Lake Macquarie|Beginner to intermediate|E, or SE to S|Spring and summer|Flat, shallow and sandy|-|Grassy reserve or water launch|Trees right at the waterline
+356|Swansea Co-Op|Lake Macquarie|Beginner to intermediate|SW to NW|Winter and early spring|Flat to choppy, knee to shoulder deep|-|Grass along the foreshore|Swansea Channel current, razor fish, road behind
+357|Heads Beach|Blacksmiths|Intermediate|NE, or S|Late September through summer|Gentler end of the beach|-|North of the flags, well clear of the wall|Breakwall, strong channel current
+358|Belmont South|Squids, Lake Macquarie|Beginner to intermediate|SW to NW|Winter and spring|Very flat and shallow|-|Awkward between the trees, drift launch|Trees, razor fish, a channel
+359|Redhead Beach|South of Newcastle|Intermediate to advanced|NE to SE|-|Powerful double bar|-|South past the surf club and flags|Rips, sharks, wind shadow at the north end
+360|Dudley Beach|Glenrock|Intermediate to advanced|NE, or S|Summer for the NE|A solid 1.5 m|-|Toward the middle, clear of the creeks|Permanent rips at the headlands, no patrol
+361|Nobbys Head|Newcastle|Intermediate to advanced|NE to E, or S|-|Waves, flatter behind the reef|-|Wide sand at the northern end|Rocks and reef, breakwall, shipping channel
+362|Corroba Beach|Stockton|Intermediate to advanced|SE to SW|-|-|Low, little sand at high tide|Grass behind the beach, widest sand|Rock walls, sharks, turbulence near the breakwall
+363|Corlette|Port Stephens|Intermediate|NE in summer, NW to W in winter|Summer and winter|Flat to bumpy chop|Mid to low for beach|Big grassy reserve, drift launch|Trees that eat kites, no beach at high tide, current
+364|Newcastle|Bar Beach|Intermediate to advanced|NE, or S|Spring to autumn|Plenty of waves|-|Sand below Dixon Park, between the flags|Rips, rocks at the southern end, reef
+594|Janies Corner|Crowdy Bay|Intermediate to advanced|SE, or NE|-|Waves and deep water|-|Clearing near the bush track|Rips, remote, sharks
+595|Kingscliff|Tweed Coast|Beginner to advanced|N to NE|Warmer months|Bump and jump between the sandbanks|Most tides|Wide, firm beach|Swimmers, submerged rocks near the river mouth
+596|Kirra|Southern Gold Coast|Advanced|N to NE|Summer|Raw ocean and shorebreak|Low for more beach|Narrow, by the groyne|Crowds, surfers, rips, submerged rock
+597|Kylies Beach|Crowdy Bay National Park|Intermediate to advanced|SE to NE|-|Ramps on the outer banks|-|4WD or from the campground|Sharks, rips, submerged rocks, remote
+665|Flat Rock|Ballina|Intermediate to advanced|S (cross-shore)|-|Reef and beach break|Low to mid|Long, open beach|Broad, shallow reef, heavy shorebreak
+599|Lake Arragan|Yuraygir National Park|Advanced|SE to ENE|-|Peeling waves, heavy shorebreak|-|On the sand near the lake outflow|Sweepy currents, shifting banks, remote
+600|Lake Cathie|Port Macquarie|Intermediate|SE to ENE|-|Open ocean peaks|Mid to outgoing|Southern end near the caravan park|Punchy shorebreak at high tide, creek mouth
+601|Lennox Head|Far North Coast|Advanced|NNE to ESE|-|Powerful reef and point waves|Low to mid|Tight, easier further north|Rocks and reef, punchy surf, surfers
+602|Lighthouse|Port Macquarie|Intermediate to advanced|SE to SSE|-|Longshore swell, punchy inside|Mid|Wide sand by the car park|Rocks near the point, shore dump, swimmers
+603|Minnie Water|Clarence Coast|Intermediate|NE to E|-|Mellow ramps, flatter between the banks|Mid to low|Best at mid to low tide|Reef at both ends
+604|Moonee Beach|Coffs Coast|Intermediate|NE to SE|-|Rolling waves, smoother near the creek|Mid to low|Firm sand near the creek mouth|Creek flow at high tide, reef near the northern point
+605|Muttonbirds|Coffs Harbour|Intermediate to advanced, confident beginners on small days|NE (cross-onshore)|-|Long lines off the reef|Mid to incoming|North end of Park Beach|Reef shelf, exposed swell
+606|Nambucca Heads|Mid North Coast|Intermediate to advanced|SE (cross-onshore)|-|Outer banks, flats behind|Mid to low|On the sandbar, gone at high tide|Outgoing current, fast-moving sandbanks
+607|Nobbys|Port Macquarie|Advanced|NE to ESE|-|Reef lines into a small bay|Mid|Narrow, between boulders|Wind shadow, reef, no room to reset
+608|North Shore|Port Macquarie|Intermediate|NE to SE|-|Long banks and ramps|-|Endless wide sand|Remote, offshore westerlies
+609|Old Bar|Manning River|Intermediate|NE to SE|-|Flat inside, beach break outside|Mid to incoming|South of town, behind the dunes|Outgoing current, shifting channels, long walk back
+610|Patches|South of Ballina|Intermediate to advanced|NE to E|Summer|Open ocean|-|Ample beach|Deep gutters, shore dump, vehicles on the beach
+611|Point Plomer|Mid North Coast|Advanced|NNE to E|-|Rough and wave-dominated|-|Grass by the campground|Dumping shorebreak, rocks, remote
+612|Pottsville|Tweed Coast|Intermediate to advanced|NE in summer, SE the rest of the year|All year|Punchy shorebreak and long sandbars|-|North of the creek mouth|Sweep, shifting gutters, swimmers
+613|Racecourse|Crescent Head|Intermediate to advanced|SE to NE|Summer|Surf and bump|-|Grass behind the headland|Rocks in the corner, strong current, no lifeguards
+614|Rainbow Beach|Bonny Hills|Intermediate to advanced|NE to SE|Summer|Punchy shorebreak, shifting waves|Incoming|Ample room on the sand|Rips, dumping waves
+615|Red Rock|Coffs Coast|Intermediate to advanced|NE to E|-|Punchy shorebreak, turquoise creek|Mid, rising for the creek|Creek’s edge near the headland|Reefy ledges, rips, strong outgoing tide
+616|Saltwater|South of Old Bar|Intermediate to advanced|NE (side-onshore)|Summer|Waves with a reef section|Mid to high|From the creek mouth|Reef and bommies, tidal flow, no rescue
+617|Sandbar|Myall Coast|Intermediate to advanced|SE to NE|-|Surf with punchy peaks|Low for more space|South of the lake outflow|Rips, strong current, no patrol
+618|Sandon|Clarence Coast|Intermediate to advanced|NE to SE, light to moderate|Summer|Surf and bump|Mid|Wide sand, away from the rocks|Shorebreak, shallow reef
+619|Sandy Beach|Coffs Coast|Intermediate to advanced|NE to SE|Warmer months|Raw surf|-|Beachfront parking and grass|Shorebreak, rips
+620|Sawtell|Coffs Coast|Intermediate, beginners in the inlet on a low tide|NE to SE|Spring and summer|Surf outside, shallow lagoons inside|Dropping|Good parking and grass near the headland|Surfers, swimmers, gusts near the headland
+621|Scotts Head|Mid North Coast|Intermediate|NE to SE|-|Bump and jump, reforming swell|Mid to high|Grass right behind the beach|Reef near the point at low tide
+622|Seal Rocks|Myall Lakes National Park|Intermediate to advanced|NE, S to SE is gusty|-|Rolling walls|Mid|Number One Beach|Reef, bommies and rocks close to shore
+623|Seven Mile North|Broken Head|Intermediate to advanced|NE, or SE|-|Wind-blown ramps|-|Flat, spacious sand|Rock patches, strong sweep in a SE, no facilities
+624|Seven Mile South|Lennox Head|Intermediate to advanced|SE to NE|-|Punchy, shifting waves|-|Ample room, dirt track access|Rips, no shelter
+625|Shelly Beach Ballina|Ballina|Advanced|NE to ENE|-|Chaotic rebound off the rocks|Mid|Narrow, by the boulders|Rock wall downwind, reef fingers, heavy shorebreak
+626|South Ballina|Richmond River|Intermediate to advanced|NE or SE|-|Rolling surf|-|Plenty of space, 4WD tracks|Rips, shore dump, beach traffic, remote
+627|South Valla|Nambucca Coast|Intermediate|NE, or SE|-|Calm in the estuary, waves outside|-|Estuary-side car park|Strong outgoing current, heavy shorebreak
+628|Tallows Beach|Byron Bay|Advanced|NE, or SE|-|Powerful surf|-|Loads of sand|Rips, strong sweep, steep beach, rocks to the north
+629|The Pass|Byron Bay|Advanced (kiting is generally discouraged)|N to NE|-|Long, peeling point waves|-|Steep beach, away from everyone|Crowds of surfers and swimmers, shifting rips
+630|Treachery Head|Seal Rocks|Intermediate to advanced|NE to ESE, light to moderate|Warmer months|Rolling surf|-|No formal launch, limited parking|Reef and rock shelves, shore dump
+631|Urunga|Coffs Coast|Intermediate to advanced|NE|Warmer months|Dumping, shifting waves|High|Grass near Hungry Head|Rock shelves, shorebreak at low tide
+632|Waves|Crescent Head|Intermediate to advanced|NE|-|Waves|Rising|Just north of the rocks|Strong rips, reef, shore dump, no reception
+633|Woody Head|Iluka|Intermediate to advanced|SE to NE, light to moderate|Summer|Reef-groomed waves|-|Grass behind the beach|Rock platforms, submerged reef, isolated
+634|Woolgoolga|Coffs Coast|Intermediate|N to NNE (cross-shore)|-|Smoother south of the reef|-|North end by the lake mouth|Headland and swimmers downwind, reef
+635|Wooli|Clarence Coast|Intermediate to advanced|NE, or SE to S|Summer for the NE|Two lines of breakers|-|Sand off South Terrace|River walls and rip downwind, boats on the bar
+636|Yamba|Pippi Beach|Intermediate to advanced|NE (cross-shore)|Summer|Proper surf|-|South of the flags|Rips, deep gutter, rocks to the north
+637|Angourie Point|Yamba|Intermediate to advanced|NE to ENE|-|Long wave faces|Mid|-|Exposed reef and rock, currents
+638|Anna Bay|Port Stephens|Intermediate to advanced|NE to E|-|Rolling beach breaks|Mid to low|Endless sand|Rips, strong currents, long distances
+639|Arrawarra Beach|Coffs Coast|Intermediate to advanced|NE to E|Summer|Rolling beach breaks|Mid|Wide beach|Rocks and reef at low tide, currents
+640|Back Beach|South of Old Bar|Intermediate to advanced|NE to E|Summer|Open beach breaks|Mid|Easy 4WD access|Reef and gutters at low tide, currents
+641|Belongil Beach|Byron Bay|Beginner to intermediate|N to NE|-|Small to medium, long and soft|Mid to high|More space to the north|River mouth current, shallow at low tide, beachgoers
+642|Black Rocks|Bundjalung National Park|Intermediate to advanced|NE to E|-|Open beach breaks|Mid|Long, empty beach|Remote, shorebreak, low-flying jets
+643|Boambee|Coffs Coast|Confident beginner to advanced|NE to E|-|Open beach breaks|Mid|Plenty of space|Currents, surfers near the headlands
+644|Boomerang Beach|Pacific Palms|Confident beginner to intermediate|NNE to ENE|-|Playful peaks|Mid|-|Rocks near the headlands, surfers, currents
+645|Booti Booti|Forster|Intermediate to advanced|NE to E, W on the lake side|-|Waves outside, flat on Wallis Lake|Low to mid|Beach, or a drift launch near the sailing club|Shorebreak at high tide, gusty westerlies
+646|Broken Head|Byron Bay|Intermediate to advanced|NE to E|-|Rolling beach break|Any|Plenty of room|Bent wind near the headland
+647|Brooms Head|Clarence Coast|Confident beginner to advanced|NE to E|-|Rolling beach break|Most tides|Plenty of room|Rocky headland, heavier in a southerly
+648|Brunswick Heads|Byron Shire|Confident beginner to advanced|NE to E|-|Shifting beach break|Mid|Wide beaches either side|Strong current at the inlet, training walls
+649|Bundagaree|Coffs Coast|Intermediate to advanced|NE to E|-|Rolling swell with reef sections|Mid|-|Reef fingers and shallow rock
+650|Cabarita|Tweed Coast|Confident beginner to advanced|NE to E|-|Regular peaks|Mid near the reef, any on the beach|Wide beach to the north|Headland and reef to the south, surfers
+651|Camden Haven|Mid North Coast|Intermediate to advanced|NE to E|-|Structured near the walls, beach break beyond|Mid|-|Strong river mouth current, training walls, rock
+652|Campbells Beach|Coffs Coast|Intermediate to advanced|NE to E|-|Beach break with reef sections|Mid|-|Reef patches at low tide
+653|Casuarina|Tweed Coast|Confident beginner to intermediate|NE to E|-|Gentle peaks|Most tides|Plenty of room|Open beach break
+654|Corindi Beach|Coffs Coast|Intermediate to advanced|NE to E|-|Beach break and reef sections|Mid|Long beach|Reef shelves at low tide
+655|Crescent Head|Mid North Coast|Confident beginner to advanced|NE to E|-|Smoother in the bay, beach break beyond|Mid|-|Rock platforms near the point
+656|Crowdy Head|Harrington|Intermediate to advanced|NE to E|-|Rolling beach break|Any|Wide, long beach|Rocks at the headland, exposed
+657|Dark Point|Myall Lakes|Intermediate to advanced|NE to E, or SE|-|Constant whitewater|Low to mid|4WD, or a 1 km walk|Remote, heavy shorebreak at high tide
+658|Dees Corner|Myall Lakes|Confident beginner to intermediate|NE to E|-|Classic beach break|Mid to low|-|Shorebreak at high tide, heavier surf in a southerly
+659|Diamond Beach|Old Bar|Confident beginner to intermediate|NE to E|-|Open beach break|Mid|Long beach|Shorebreak at high tide
+660|Diggers Camp|Yuraygir National Park|Intermediate to advanced|NE to E|-|Beach break and reef|Mid|-|Reef, fast sweep in southerlies, remote
+661|Dunbogan Beach|Camden Haven|Confident beginner to intermediate|NE to E|-|Shifting beach break|Mid|Long, open sand|Currents at the ends, vehicles on the sand
+662|Evans Head|Richmond Coast|Confident beginner to intermediate|NE to E|Summer|Spaced peaks and flatter pockets|Mid|Open sand|River mouth flow, swimmers and surfers
+663|Fingal Bay|Port Stephens|Confident beginner to intermediate|NE to E|Summer|Forgiving peaks and calm pockets|Mid|-|Water movement near the island, swimmers
+664|Fingal Head|Tweed Heads|Intermediate to advanced|NE to E|-|Beach break and point lines|Mid|Compact beach|Reef shelves, surfers and swimmers
+666|Flat Top|Woolgoolga|Intermediate to advanced|E to SE|-|Pure open coast swell|High to cover the rock|-|Shallow rock platform, shorebreak
+667|Forster Beach|Forster|Intermediate to advanced|NE to ENE|Summer|Clean lines and a long left|Low for launch room|Tight, by the ocean baths|Reef and submerged rock, crowds, bar current
+668|Goolawah Beach North|Crescent Head|Advanced|NE, or SE|Summer|Punchy surf|-|Endless beach, no facilities|Steep shorebreak, very remote
+669|Grassy Head|Macleay Coast|Intermediate|NE to SE|Summer|Small swell lines|Mid|Through the pines from the campground|Remote, no rescue
+670|Harrington|Manning River|Intermediate to advanced|NE, S to SE is gustier|-|River flats and clean peelers|Mid to high|North of the breakwater|Ripping entrance current, submerged rocks
+671|Hastings Point|Tweed Coast|Advanced|NE (cross-shore)|-|Small wind swell, narrow creek|High|Tight near the headland and creek|Reef, rocks, swimmers and surfers
+672|Hat Head|Hat Head National Park|Intermediate to advanced|N to NE|-|Exposed surf|Low for space, mid to high for cleaner water|South of the creek entrance|Sweep, rocky outcrops, no lifeguards
+673|Hawks Nest|Port Stephens|Advanced|NE (offshore)|-|Butter flat, waist-deep|Mid to incoming|Just enough space on the spit|Offshore wind across a wide bay
+674|Horseshoe Bay|South West Rocks|Intermediate|NE, light|-|Calm in the bay|Mid to high|Grass by the car park|Swirling gusts, swimmers, snorkellers
+675|Iluka Beach|Iluka|Intermediate to advanced|NE to SE|-|Shifting outer banks|-|Closer to the bush, away from swimmers|Drift and sweep, long walk back

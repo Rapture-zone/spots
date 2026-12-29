@@ -49,7 +49,7 @@
 54|Sandy Cape|Jurien Bay|Intermediate to advanced
 55|Sandy’s Ladder|Port Denison|Intermediate to advanced
 56|Sebas Song|Wannanup, Mandurah|Beginner on light days, intermediate to advanced when it’s pumping
-57|Stan’s Camp|Ningaloo Coast|Advanced
+57|Stan’s Camp|South of Coral Bay, Ningaloo Coast|Advanced|S to SW|Spring through summer|Flat lagoon, reef breaking out the back|Mid to high|On the sand in front of camp|Coral close in and shallow at low tide, offshore easterlies, no facilities
 58|T-Bone Bay|Cape Range, Exmouth|Intermediate to advanced
 59|Tantabiddi|Ningaloo Coast|Advanced
 60|The Spot|Two Rocks|Intermediate to advanced
@@ -86,3 +86,4 @@
 97|Bunker Bay|Dunsborough|Intermediate to advanced|WNW to W (side-on)|Summer, and when fronts roll through|Not flat, rideable faces and little kickers|Mid to high|Plenty of room at the western end|Reef patches, swimmers, SW blows out to sea
 98|Busselton|Geographe Bay|Beginner to intermediate (never on a SW, it’s offshore)|WNW to W|Transitional weather and fronts|Flat and shallow|-|Wide, easy beaches|Offshore SW winds, swimmers, seagrass, the jetty
 99|Cable Beach|Broome|Intermediate to advanced|S to SW|Dry season|Open ocean, long clean runs|Mid to low|Hard-packed sand at low tide, rig near the dunes|Rocks and backwash at high tide, massive tides
+80|Knobby Head|Between Augusta and Margaret River|Advanced|S to W, NW works too|-|Reef waves when the swell’s running|-|Sandy gaps on the southern side of the head|Rocks and reef, gusty SE, offshore easterlies, nobody about to help

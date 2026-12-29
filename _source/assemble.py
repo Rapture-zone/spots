@@ -56,6 +56,7 @@ def load(sts):
         facts={k:o[k] for k in K if k in o},guide=g,src=[(ph['st'],x) for x in n],
         photos=[f'{slug(name)}-{i}.jpg' for i in range(1,len(n)+1)],full=[f"https://rapture-zone.github.io/{REPO[ph['st']]}/{ph['st']}/{x}" for x in n])
       if old and old[0] in DIR and old[0] not in BADDIR: d['directions']=DIR[old[0]]
+      if pid=='80': d['directions']=(-34.2558987,115.0279612)  # Cosy Corner car park, the link Jaso gave
       S.append(d)
   km=lambda a,b:math.hypot((a['lat']-b['lat'])*111.2,(a['lon']-b['lon'])*111.2*math.cos(math.radians(a['lat'])))
   for a in S:

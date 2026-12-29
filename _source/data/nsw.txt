@@ -146,19 +146,19 @@
 615|Red Rock|Coffs Coast|Intermediate to advanced|NE to E|-|Punchy shorebreak, turquoise creek|Mid, rising for the creek|Creek’s edge near the headland|Reefy ledges, rips, strong outgoing tide
 616|Saltwater|South of Old Bar|Intermediate to advanced|NE (side-onshore)|Summer|Waves with a reef section|Mid to high|From the creek mouth|Reef and bommies, tidal flow, no rescue
 617|Sandbar|Myall Coast|Intermediate to advanced|SE to NE|-|Surf with punchy peaks|Low for more space|South of the lake outflow|Rips, strong current, no patrol
-618|Sandon|Clarence Coast|Intermediate to advanced|NE to SE, light to moderate|Summer|Surf and bump|Mid|Wide sand, away from the rocks|Shorebreak, shallow reef
+618|Sandon|Yuraygir National Park|Intermediate to advanced|SE to SSE, or NE|Spring and summer|Smaller waves behind the island, calm in the river mouth|-|Open beach up from the river, by the campground|Hard current at the river mouth, offshore westerlies
 619|Sandy Beach|Coffs Coast|Intermediate to advanced|NE to SE|Warmer months|Raw surf|-|Beachfront parking and grass|Shorebreak, rips
 620|Sawtell|Coffs Coast|Intermediate, beginners in the inlet on a low tide|NE to SE|Spring and summer|Surf outside, shallow lagoons inside|Dropping|Good parking and grass near the headland|Surfers, swimmers, gusts near the headland
 621|Scotts Head|Mid North Coast|Intermediate|NE to SE|-|Bump and jump, reforming swell|Mid to high|Grass right behind the beach|Reef near the point at low tide
 622|Seal Rocks|Myall Lakes National Park|Intermediate to advanced|NE, S to SE is gusty|-|Rolling walls|Mid|Number One Beach|Reef, bommies and rocks close to shore
 623|Seven Mile North|Broken Head|Intermediate to advanced|NE, or SE|-|Wind-blown ramps|-|Flat, spacious sand|Rock patches, strong sweep in a SE, no facilities
-624|Seven Mile South|Lennox Head|Intermediate to advanced|SE to NE|-|Punchy, shifting waves|-|Ample room, dirt track access|Rips, no shelter
+624|Seven Mile South|Lennox Head|Intermediate to advanced|NE to SE, or S|Spring and summer|Punchy surf, shifting banks|-|Open sand north of the surf club|Strong currents, coffee rock downwind in a NE, offshore westerlies
 625|Shelly Beach Ballina|Ballina|Advanced|NE to ENE|-|Chaotic rebound off the rocks|Mid|Narrow, by the boulders|Rock wall downwind, reef fingers, heavy shorebreak
 626|South Ballina|Richmond River|Intermediate to advanced|NE or SE|-|Rolling surf|-|Plenty of space, 4WD tracks|Rips, shore dump, beach traffic, remote
-627|South Valla|Nambucca Coast|Intermediate|NE, or SE|-|Calm in the estuary, waves outside|-|Estuary-side car park|Strong outgoing current, heavy shorebreak
+627|South Valla|Nambucca Coast|Intermediate to advanced|NE to S, SW is gusty|Summer afternoons for the NE|Flat in the creek, open surf outside|Outgoing for flat water in the creek|On the sand towards the creek mouth|Rips, creek current pulling out, headland rocks, cross-offshore N
 628|Tallows Beach|Byron Bay|Advanced|NE, or SE|-|Powerful surf|-|Loads of sand|Rips, strong sweep, steep beach, rocks to the north
 629|The Pass|Byron Bay|Advanced (kiting is generally discouraged)|N to NE|-|Long, peeling point waves|-|Steep beach, away from everyone|Crowds of surfers and swimmers, shifting rips
-630|Treachery Head|Seal Rocks|Intermediate to advanced|NE to ESE, light to moderate|Warmer months|Rolling surf|-|No formal launch, limited parking|Reef and rock shelves, shore dump
+630|Treachery Head|Seal Rocks|Advanced|SW to SE, or E|Autumn and winter for the SW, summer for southerly changes|High-energy waves|-|In the corner under the headland, walk in or 4WD|Strong rips, heavy shorebreak, rocks, offshore northerlies, no patrol
 631|Urunga|Coffs Coast|Intermediate to advanced|NE|Warmer months|Dumping, shifting waves|High|Grass near Hungry Head|Rock shelves, shorebreak at low tide
 632|Waves|Crescent Head|Intermediate to advanced|NE|-|Waves|Rising|Just north of the rocks|Strong rips, reef, shore dump, no reception
 633|Woody Head|Iluka|Intermediate to advanced|SE to NE, light to moderate|Summer|Reef-groomed waves|-|Grass behind the beach|Rock platforms, submerged reef, isolated

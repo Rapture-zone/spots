@@ -203,3 +203,4 @@
 673|Hawks Nest|Port Stephens|Advanced|NE (offshore)|-|Butter flat, waist-deep|Mid to incoming|Just enough space on the spit|Offshore wind across a wide bay
 674|Horseshoe Bay|South West Rocks|Intermediate|NE, light|-|Calm in the bay|Mid to high|Grass by the car park|Swirling gusts, swimmers, snorkellers
 675|Iluka Beach|Iluka|Intermediate to advanced|NE to SE|-|Shifting outer banks|-|Closer to the bush, away from swimmers|Drift and sweep, long walk back
+shs|Shellharbour South Beach|Shellharbour|Intermediate|S to SE (onshore)|-|Small waves and smoother water, smaller towards the south end|-|Sand away from the patrol area|Rock platform off the northern end, marina breakwall at the south end, gusty NE (cross off-shore)

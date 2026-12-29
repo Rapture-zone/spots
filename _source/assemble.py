@@ -4,15 +4,17 @@ from photos import pins,REPO,AB
 ST={v:k for k,v in AB.items()}
 G=json.load(open('guides.json'));OLD=json.load(open('oldfacts.json'));PH=json.load(open('photos.json'))
 PIN={p[0]:p for p in pins}
+VID=json.load(open('videos.json'))   # pin -> video id
 DIR={a:(float(b),float(c)) for a,b,c in (x.split(',') for x in open('dirs.txt').read().split())}
 BADDIR={'dwyers-leap','dunes-beach','sandys-ladder'}
-VID=json.load(open('videos.json'))   # pin -> video id
 slug=lambda n:re.sub(r'[^a-z0-9]+','-',re.sub(r"['’]",'',n.lower())).strip('-')
 from match import nz
 OP={}
 _km=lambda a,b:math.hypot((a[0]-b[0])*111.2,(a[1]-b[1])*111.2*math.cos(math.radians(a[0])))
 SLUGVID={v[0]:k for k,v in OLD.items()}
 PH['bf']=dict(st='sa',photos=['blackfellows-1.jpg','blackfellows-2.jpg']);PIN['bf']=['bf','Black Fellows Caves','South Australia','-37.950771','140.470057','']
+PH['shs']=dict(st='nsw',photos=['shell-harbour-south-beach-1.jpg','shell-harbour-south-beach-2.jpg']);PIN['shs']=['shs','Shellharbour South Beach','New South Wales','-34.5831983','150.8722808','']  # no map pin yet, location from the drone file
+VID['shs']='WmPgBHaOrvs'
 MAN={'port-lincoln':'724','port-gibbon':'722','southport-beach':'731','kennet-river':'121','goolwa-beach':'701','port-hughes':'723','black-fellows-caves':'bf','baird-bay':'680'}
 def op(s):
   return MAN.get(s) or min((p for p in pins if p[2] in('South Australia','Victoria')),key=lambda p:_km((float(p[3]),float(p[4])),DIR[s]))[0]

@@ -45,18 +45,18 @@
 50|Port Kennedy|Rockingham|Beginner to intermediate (beginners on light days)
 51|Red Bluff|North of Carnarvon|Advanced|W to WSW (side-onshore to cross-shore)|-|Rolling swell and chop, flat sections are rare|-|Open beach with a heavy shore break|Dumping shore break, reefy point break, wind shadow, no rescue
 52|Safety Bay|Rockingham|Beginner to advanced
-53|Sandy Bay|Cape Range, Exmouth|Intermediate to advanced
+53|Sandy Bay|Cape Range, Exmouth|Intermediate to advanced|SSW to SW (cross-offshore at the launch)|Mid August to March|Flat, shallow lagoon||Out towards the tip of the point for cleaner air|Strong current at the southern end, wind shadow at the launch, offshore in a S
 54|Sandy Cape|Jurien Bay|Intermediate to advanced
 55|Sandy’s Ladder|Port Denison|Intermediate to advanced
 56|Sebas Song|Wannanup, Mandurah|Beginner on light days, intermediate to advanced when it’s pumping
 57|Stan’s Camp|South of Coral Bay, Ningaloo Coast|Advanced|S to SW|Spring through summer|Flat lagoon, reef breaking out the back|Mid to high|On the sand in front of camp|Coral close in and shallow at low tide, offshore easterlies, no facilities
-58|T-Bone Bay|Cape Range, Exmouth|Intermediate to advanced
-59|Tantabiddi|Ningaloo Coast|Advanced
+58|T-Bone Bay|Cape Range, Exmouth|Intermediate to advanced|SSW to SW (cross-shore to cross-onshore)||Shallow, clear lagoon, mostly sand||Widest sand is at the creek mouth|Coral patches, narrow beach at high tide, gusty offshore easterlies, remote
+59|Tantabiddi|Ningaloo Coast|Advanced|SW (cross-shore)||Big, sheltered lagoon||Sand north-east of the boat ramp, not at the ramp|Boat traffic, moorings, coral heads, gusty with too much south
 60|The Spot|Two Rocks|Intermediate to advanced
-61|Torpedo Bay|Exmouth|Advanced
+61|Torpedo Bay|Exmouth|Advanced|SW (cross-shore)|Mid August to March|Waves on the outside reef patches||Middle of a short, steep beach, down near the water|Reef, rocks at both ends, gusty in a SSW, offshore in a S or easterly
 62|Town Beach Exmouth|Exmouth|Intermediate to advanced (it’s offshore)
 63|Trigg Beach|Perth|Advanced
-64|Turquoise Bay|Cape Range, Exmouth|Advanced
+64|Turquoise Bay|Cape Range, Exmouth|Advanced|SSW to SW (cross-shore to cross-onshore)|||Not high tide, that’s when the current gets going|Open sand well south of the point|Strong current out to the reef gap, snorkellers all along the beach
 65|Wedge Island|North of Lancelin|Intermediate to advanced
 66|Whalebone Point|Shark Bay|Intermediate to advanced
 67|Woodman Point|Coogee, Perth|Beginner to advanced
@@ -82,7 +82,7 @@
 91|Surfers Point|Margaret River|Advanced|Summer seabreeze, variable|Summer|Powerful reef waves|Mid to high|Not much sand, most go out through the channel|Reef, big waves, strong currents
 92|Town Beach Broome|Broome|Intermediate to advanced|E to SSE land breeze, often light|Early dry season|Shallow tidal bay|High (mudflats at low)|Tricky getting in and out, self-launch|Hidden rocks, mudflats, very high tides, crocs, gear theft
 93|Turkey Point|Bunbury|Intermediate|NW to SW|Summer|Flat on the estuary side, small chop|High|Quiet beach, self-launch|Mudflats at low tide, fishing lines, no rescue
-95|Yallingup|South West|Advanced|S to SE seabreeze, mid-afternoon|Summer|Punchy swell and long rides|Mid to high|Main beach, straight into the surf|Reef, rip, shore break, wind can swing offshore
+95|Yallingup|South West|Advanced|SW to WSW (cross-shore to cross-onshore)|November to March|Punchy swell and long rides|Mid to high|Sand north of the swimming lagoon, past the last rocks|Wind shadow in a S or SSW, shorebreak, rocks, light wind downwind at Rabbits
 97|Bunker Bay|Dunsborough|Intermediate to advanced|WNW to W (side-on)|Summer, and when fronts roll through|Not flat, rideable faces and little kickers|Mid to high|Plenty of room at the western end|Reef patches, swimmers, SW blows out to sea
 98|Busselton|Geographe Bay|Beginner to intermediate (never on a SW, it’s offshore)|WNW to W|Transitional weather and fronts|Flat and shallow|-|Wide, easy beaches|Offshore SW winds, swimmers, seagrass, the jetty
 99|Cable Beach|Broome|Intermediate to advanced|S to SW|Dry season|Open ocean, long clean runs|Mid to low|Hard-packed sand at low tide, rig near the dunes|Rocks and backwash at high tide, massive tides

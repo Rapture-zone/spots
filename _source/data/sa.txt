@@ -1,4 +1,4 @@
-@corny-point|Corny Point|Yorke Peninsula|Intermediate to advanced
+@corny-point|Corny Point|Yorke Peninsula|Intermediate to advanced|NW in winter, SE in summer (both cross-shore)|Winter, and some summer days|Flat and shallow over white sand|Mid to high|Right from the steps by the shacks|Offshore southerlies, reef and weed off the shack end, rocks
 @clinton|Clinton|Yorke Peninsula|Intermediate to advanced
 @chinamans-hat|Chinaman’s Hat|Yorke Peninsula|Intermediate to advanced
 @cowrie-island|Cowrie Island|Beachport|Intermediate
@@ -13,7 +13,7 @@
 @gull-rock|Gull Rock|Fleurieu Peninsula|Advanced
 @haycock-point|Haycock Point|Fleurieu Peninsula|Intermediate
 @hove|Hove|Adelaide|Beginner to intermediate
-@ilfracombe-road|Ilfracombe Road|Yorke Peninsula|Advanced
+@ilfracombe-road|Ilfracombe Road|Yorke Peninsula|Advanced|SW (cross-onshore) or S (cross-shore)|October into summer|Proper surf beach|-|Long beach past the headland, where the cliffs drop away|Rips, drift to the north, cliff walk with your gear, reef and patchy air in the cove
 @kingston|Kingston|Limestone Coast|Beginner to advanced
 @largs-beach|Largs Beach|Adelaide|Beginner to intermediate
 @long-beach|Long Beach|Lings Road, Robe|Intermediate to advanced
@@ -26,12 +26,12 @@
 @north-shields|North Shields|Port Lincoln|Beginner to intermediate
 @parham|Parham|Adelaide Plains|Beginner to intermediate
 @point-bell|Point Bell|Far West Coast|Advanced
-@pondalowie-bay|Pondalowie Bay|Yorke Peninsula|Advanced
-@port-hughes|Port Hughes|Yorke Peninsula|Beginner to intermediate
+@pondalowie-bay|Pondalowie Bay|Yorke Peninsula|Advanced|W to WNW (cross-onshore), NW is dead onshore|June to September|Calm, sandy pocket in the southern corner||Drive-on sand, up the beach from the boat trailers|Moored boats, reef near the island, weed piles, offshore S to SSE in summer
+@port-hughes|Port Hughes|Yorke Peninsula|Beginner to intermediate|SW (cross-onshore), or N in winter (cross-shore)|Late October to April|Sandbars with flat strips between them|Half tide, coming in|Main beach, a good way north of the jetty|Fenced swimming area at the jetty, sudden drop-off, narrow beach at high tide
 @port-gibbon|Port Gibbon|The Sanctuary, Eyre Peninsula|Intermediate to advanced
 @port-neill|Port Neill|Eyre Peninsula|Beginner to intermediate
 @port-lincoln|Port Lincoln|Eyre Peninsula|Intermediate to advanced
-@port-paterson|Port Paterson|Port Augusta|Beginner to intermediate
+@port-paterson|Port Paterson|Port Augusta|Beginner to intermediate|SE to SSE (cross-shore to cross-onshore)|||Top half of the tide|Hard sand at the southern end of the beach|Mud at low tide, mangroves, sharp shells and shoots, no facilities
 @port-vincent|Port Vincent|Yorke Peninsula|Beginner to intermediate
 @robe|Robe|Limestone Coast|Beginner to advanced
 @sheringa-beach|Sheringa Beach|Eyre Peninsula|Intermediate to advanced
@@ -65,6 +65,6 @@
 @finger-point|Finger Point|Port MacDonnell|Advanced
 @nene-valley|Nene Valley|Limestone Coast|Intermediate
 @pelican-point|Pelican Point|Limestone Coast|Intermediate to advanced
-@picaninnie-ponds|Piccaninnie Ponds|Limestone Coast|Not recommended for kiting
+@picaninnie-ponds|Piccaninnie Ponds|Limestone Coast|Advanced|SE (cross-onshore) or W (cross-shore)|Summer for the SE, fronts for the W|Wild surf, lines of whitewater|-|Wide, hard sand on the ocean side of the creek|Rips, big surf, the outlet creek, a long way from help
 @port-macdonnell|Port MacDonnell|Limestone Coast|Beginner inside the harbour, advanced on the outer reef
 691|Coorong Lookout|Murray Mouth, Hindmarsh Island|Advanced|SE to W, S is the pick|Summer afternoons|Shallow and flat inside the mouth|As the tide runs out|Heaps of sand at Sugars Beach|Very strong current out the mouth, sharks, dredges and pipes, offshore N to E

@@ -25,7 +25,7 @@
 @point-addis|Point Addis|Surf Coast|Advanced
 @point-henry|Point Henry|Geelong|Beginner to advanced
 @petersborough|Peterborough|Shipwreck Coast|Advanced
-@point-impossible-beach|Point Impossible|Torquay|Intermediate to advanced
+@point-impossible-beach|Point Impossible Beach|Torquay|Intermediate to advanced
 @point-danger|Point Danger|Torquay|Advanced
 @port-arlington|Portarlington|Bellarine Peninsula|Beginner inside the harbour, advanced outside the reef
 @port-fairy-bay|Port Fairy Bay|Port Fairy|Beginner at East Beach, intermediate to advanced at South Beach

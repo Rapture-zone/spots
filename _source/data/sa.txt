@@ -37,7 +37,7 @@
 @sheringa-beach|Sheringa Beach|Eyre Peninsula|Intermediate to advanced
 @lolo-beach|Lolo Beach|Sleaford Bay, Port Lincoln|Intermediate to advanced
 @smoky-bay|Smoky Bay|Eyre Peninsula|Beginner to intermediate
-@southend|Southend|Limestone Coast|Intermediate to advanced
+@southend|Southend|Limestone Coast|Intermediate to advanced|W (cross-onshore), or SSW a couple of km north|May to September for the W, summer for the SSW|Small and friendly, more swell further north|Mid|Last access track at the northern end, past the groynes|Groynes, offshore SSW in front of town, few ways off the beach
 @stansbury|Stansbury|Yorke Peninsula|Beginner to intermediate
 @tiddy-widdy-beach|Tiddy Widdy Beach|Yorke Peninsula|Beginner to intermediate
 @venus-bay|Venus Bay|Eyre Peninsula|Intermediate to advanced

@@ -36,7 +36,7 @@
 38|Mandalay Beach|Walpole|Advanced
 39|Mauritius Beach|Exmouth|Intermediate to advanced|WSW seabreeze (clean, cross-shore)
 40|Mesa|Cape Range, Exmouth|Intermediate to advanced
-41|Mildura Wreck|Exmouth|Advanced
+41|Mildura Wreck|Exmouth|Advanced|E to ESE (cross-onshore to cross-shore)|Winter easterlies||High|Right of the car park, well down the beach from the point|Rock along the edge, rusty wreck, open ocean downwind, swirling SW
 42|Milligan Island|Green Head|Intermediate to advanced
 46|Peaceful Bay|Between Walpole and Denmark|Intermediate to advanced
 47|Pelican Point|Carnarvon|Beginner to advanced (beginners stay clear of the river mouth)
@@ -83,7 +83,7 @@
 92|Town Beach Broome|Broome|Intermediate to advanced|E to SSE land breeze, often light|Early dry season|Shallow tidal bay|High (mudflats at low)|Tricky getting in and out, self-launch|Hidden rocks, mudflats, very high tides, crocs, gear theft
 93|Turkey Point|Bunbury|Intermediate|NW to SW|Summer|Flat on the estuary side, small chop|High|Quiet beach, self-launch|Mudflats at low tide, fishing lines, no rescue
 95|Yallingup|South West|Advanced|SW to WSW (cross-shore to cross-onshore)|November to March|Punchy swell and long rides|Mid to high|Sand north of the swimming lagoon, past the last rocks|Wind shadow in a S or SSW, shorebreak, rocks, light wind downwind at Rabbits
-97|Bunker Bay|Dunsborough|Intermediate to advanced|WNW to W (side-on)|Summer, and when fronts roll through|Not flat, rideable faces and little kickers|Mid to high|Plenty of room at the western end|Reef patches, swimmers, SW blows out to sea
+97|Bunker Bay|Dunsborough|Intermediate to advanced|NW (cross-onshore)|Winter, as fronts roll in|Bumpy, with a bit of swell|Mid to high|Turn right from the car park, the further east the better|Rocks at both ends, weed and reef patches, gusty in a WNW, offshore in a southerly
 98|Busselton|Geographe Bay|Beginner to intermediate (never on a SW, it’s offshore)|WNW to W|Transitional weather and fronts|Flat and shallow|-|Wide, easy beaches|Offshore SW winds, swimmers, seagrass, the jetty
 99|Cable Beach|Broome|Intermediate to advanced|S to SW|Dry season|Open ocean, long clean runs|Mid to low|Hard-packed sand at low tide, rig near the dunes|Rocks and backwash at high tide, massive tides
 80|Knobby Head|Between Augusta and Margaret River|Advanced|S to W, NW works too|-|Reef waves when the swell’s running|-|Sandy gaps on the southern side of the head|Rocks and reef, gusty SE, offshore easterlies, nobody about to help

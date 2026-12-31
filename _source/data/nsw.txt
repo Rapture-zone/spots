@@ -15,7 +15,7 @@
 255|Bunga Beach|South of Bermagui|Intermediate to advanced|NE (cross-onshore), or S|Summer|Punchy shorebreak|-|Northern end by the lagoon mouth|Permanent rips at both rocky ends, cobbles mid-beach
 256|Three Brothers|Baragoot Beach|Intermediate to advanced|NE (cross-shore)|Summer|Exposed beach break|-|South side of Baragoot Lake|Lake entrance when it’s open, no patrol, remote
 257|Beares Beach|Bermagui|Intermediate to advanced|NE, or SE to S|Summer for the NE|Beach and reef breaks|-|Blue Head end, away from the rocks|Jagged rocks downwind, strong rips, dogs
-258|Bermagui|River mouth|Intermediate|E to S, NE is gusty and cross-offshore|Summer for the NE|Flat over shallow sandbanks|High|Sand on the northern shore|Boats, strong tidal flow, grounding as the tide drops
+258|Bermagui|Moorhead Beach|Intermediate|NE (onshore by the wall, more angle further north)|October to March|Beach break with little ramps|-|On the sand, north along the beach|Boats at the river mouth, rip along the northern rocks, offshore southerlies and westerlies
 259|Ingenia Wallaga Lake|Wallaga Lake|Intermediate|W to SW|Winter|Flat lake|-|Grass by the ramp, drift launch|Trees, water skiers, weed, offshore NE
 260|Honeysuckles|Wallaga Lake entrance|Beginner to intermediate inside, intermediate on the ocean side|NE, or SE|Summer|Flat over the shoals, surf outside|-|Sand near the entrance, clear of the rocks|Strong flow when the entrance is open, rips
 261|Mystery Bay|Tilba|Advanced|NE, close to onshore|Summer|Messy kickers over the reef|-|Sand or grass by the boat ramp|Shallow rocks and reef everywhere, no patrol

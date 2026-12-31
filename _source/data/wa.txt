@@ -14,7 +14,7 @@
 15|Coronation Beach|Geraldton|Intermediate to advanced
 16|Cottesloe|Perth|Intermediate to advanced
 17|Denham|Shark Bay|Beginner to advanced
-18|Dunes Beach|Exmouth|Advanced
+18|Dunes Beach|Exmouth|Advanced|WSW seabreeze (strong, clean, cross-shore)
 19|Dwyer’s Leap|Carnarvon|Beginner to intermediate
 20|Eagle Bluff|Shark Bay|Intermediate to advanced
 21|Fourth Beach|Esperance|Intermediate to advanced
@@ -34,7 +34,7 @@
 36|Leeman|Turquoise Coast|Intermediate to advanced
 37|Leighton Beach|Fremantle, Perth|Confident beginner to advanced
 38|Mandalay Beach|Walpole|Advanced
-39|Mauritius Beach|Exmouth|Intermediate to advanced
+39|Mauritius Beach|Exmouth|Intermediate to advanced|WSW seabreeze (clean, cross-shore)
 40|Mesa|Cape Range, Exmouth|Intermediate to advanced
 41|Mildura Wreck|Exmouth|Advanced
 42|Milligan Island|Green Head|Intermediate to advanced

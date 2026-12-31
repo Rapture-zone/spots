@@ -29,9 +29,9 @@
 481|Godfreys Beach|Stanley|Intermediate to advanced|N to NE|Summer afternoons|Medium, messy waves|Low|Sand by the big car park|Submerged rocks, powerlines, gusts off The Nut, crowds
 482|Anthony Beach|West of Stanley|Intermediate, advanced in a SW|NE, W for a downwinder, SW (cross-offshore)|Summer, W in winter|Shallow bars with small waves|-|13 km of hard, flat sand|Tide rips through the inlet, remote
 483|Montagu|Robbins Passage|Advanced|SW (offshore)|Spring and summer|Glassy|-|Campground grass, clear of the vans|Offshore wind, deep tidal channel, rocks
-484|Mount Cameron Beach|Marrawah|Advanced|S to SW|Summer|Raw west coast waves|-|Walk in, plenty of sand|Strong rips, reef, big swell, sacred rock carvings to the north
+484|Mount Cameron Beach|Marrawah|Advanced|WSW|Summer|Raw west coast waves|-|Walk in, plenty of sand|Strong rips, reef, big swell, sacred rock carvings to the north
 485|Marrawah|Green Point|Intermediate to advanced|S to SW|Summer|Smallest waves on the beach|-|Just north of the car park|Reef platforms, rips
-486|Periwinkle Beach|Marrawah|Advanced|SW (cross-onshore)|Summer|Big Southern Ocean swell|-|Short beach at the south end|Reef and rocks, permanent rip, offshore easterlies
+486|Periwinkle Beach|Marrawah|Advanced|WSW (cross-onshore)|Summer|Big Southern Ocean swell|-|Short beach at the south end|Reef and rocks, permanent rip, offshore easterlies
 487|Nettley Bay|Marrawah|Advanced|SW, or NE (cross-offshore)|Summer|Reef waves|High|Tiny pocket of sand|Reef everywhere, cobbles, big swell
 488|Lighthouse Beach|West Point, Marrawah|Intermediate on small days, advanced in a swell|S to SW|Summer|Small in the corners, heavy in the middle|Mid|Sand back from the water|Reef out front, rock along the shore, rips
 489|Mawson Bay|Bluff Hill Point|Advanced|S to SSW, or NE|Summer|Big reef break|-|Sand at the north end of the cove|Reef shelves at low tide, big swell
@@ -42,7 +42,7 @@
 494|Gaffney Point|Temma|Intermediate to advanced, small swell only|S to SW|Summer|Flats inside the reef|-|Sand between the point and the shacks|Big swell, reef, remote
 495|Temma Harbour|West Coast|Advanced|S or NW on a small swell|-|Reef waves|-|Sheltered coves or the grass|Reefs just off the sand, wild seas
 496|Beechford|Curries River|Advanced|W, or NE in summer|All year|Smooth wind over a boulder bottom|Low to spot the reefs|Sand near the river mouth, last bit 4WD only|Boulders and reef, remote
-497|Granville Harbour|West Coast|Advanced|N to NW|Winter|West coast swell|-|Tight, short strip of sand|Rock downwind, powerlines, boulders
+497|Granville Harbour|West Coast|Advanced|SW|Winter|West coast swell|-|Tight, short strip of sand|Rock downwind, powerlines, boulders
 498|Trial Harbour|West Coast|Advanced|N to NW|-|Reef and big swell|Tide dependent, the beach can disappear|A single 50 m gap of sand|Reef both sides, rips, wind shadow, isolated
 499|Ocean Beach|Strahan|Advanced|S to SW|-|Big, heavy surf, often around 3 m|-|Huge flat beach|Dozens of rips, heavy waves
 500|Bonnet Bay|Hells Gates, Macquarie Harbour|Advanced|N, or S on the lower tides|Winter is windiest|Deep, tea-coloured water|Low, incoming|Heaps of firm sand|Very strong current out the Gates, gusts
@@ -63,7 +63,7 @@
 515|Blackmans Bay|South of Hobart|Advanced|SE to E|Summer|Small chop|-|Middle of the beach|Rock platforms, swimmers, limited room
 516|Kingston Beach|South of Hobart|Intermediate|ENE to SE|Summer|-|Mid to low|Sand away from the flags|Swimmers, shadows from trees and buildings
 517|Taroona|Hobart|Intermediate to advanced|E to SE|Summer|-|Either side of low|Tight, find a sandy gap|Rocks, trees behind, boats
-518|Nutgrove Beach|Sandy Bay, Hobart|Advanced|SE, or S|Summer|-|A couple of hours either side of high or low|Sand, clear of the swimmers|River current, trees and houses, fickle wind
+518|Nutgrove Beach|Sandy Bay, Hobart|Advanced|ESE|Summer|-|A couple of hours either side of high or low|Sand, clear of the swimmers|River current, trees and houses, fickle wind
 519|Bellerive|Hobart|Intermediate|SE or SW|Summer|Choppy with confusing bounce|-|Fine on a quiet day|Current, swimmers
 520|Howrah Beach|Hobart|Intermediate|SE to SW|Summer|-|-|Grass near Wentworth Park, or the sand|Rocks at Second Bluff, swimmers, gusty westerlies
 521|Glamorgan St|Tranmere, Hobart|Intermediate to advanced|S to SW, often 10 to 15 knots|Late spring to early autumn|-|Low, for more beach|Tight strip of sand and gravel|Rock shelves, houses and road, river current
@@ -118,7 +118,7 @@
 570|Shelly Point|Beaumaris|Intermediate to advanced|NE, or SE to S|Spring and summer|Solid surf peaks|-|The beach with the reef upwind of you|Reef, scattered rocks, rips
 571|Dianas Beach|North of Beaumaris|Intermediate to advanced|NE to SE|Summer|Up to 1.5 m|-|Big sand flat by the basin mouth|Rips at the north end and inlet
 572|Peron Dunes|St Helens Point|Intermediate|NE, or E to SE|December to March|Small to medium waves|Low to mid|Heaps of room, after a walk over the dunes|Rips along the bar, big swell
-573|Blanche Point Cove|St Helens Point|Advanced|SE, small swell only|-|Down-the-line waves|Incoming or around high|Eastern end, clear of the rocks|Savage rip from the barway, gusts, closeouts
+573|Blanche Point Cove|St Helens Point|Advanced|NE, small swell only|-|Down-the-line waves|Incoming or around high|Eastern end, clear of the rocks|Savage rip from the barway, gusts, closeouts
 574|St Helens|Georges Bay|Intermediate|N to NW|Summer|Flat and shallow|-|Thin strip of sand, wade out|Powerlines, trees and road, turbulent wind
 575|Humbug|Georges Bay|Intermediate|NE to SE|Summer|Flat to light chop|-|Skinny beach, drift launch|Powerlines and road, moored yachts, stones
 576|Binalong Bay|Bay of Fires|Intermediate|NE|Summer|Around a metre of swell|-|Near the footbridge|Swimmers, offshore westerlies

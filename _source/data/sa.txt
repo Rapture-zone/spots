@@ -49,10 +49,10 @@
 @whyalla|Whyalla|Eyre Peninsula|Beginner to intermediate
 @wauraltee-beach|Wauraltee Beach|Yorke Peninsula|Beginner to intermediate
 @sultana-point|Sultana Point|Edithburgh, Yorke Peninsula|Advanced
-@cape-jaffa|Cape Jaffa|Limestone Coast|Intermediate to advanced
+@cape-jaffa|Cape Jaffa|Limestone Coast|Intermediate to advanced|SSW to SW on the western side, NW in winter|December to March, and winter fronts|Flat, nothing but wind chop||Massive sandy point, soft sand, 4WD track|Seaweed, reef, SSW to SW is offshore on the northern side
 @cactus-beach|Cactus Beach|Far West Coast|Advanced
-@browns-beach|Brown’s Beach|Yorke Peninsula|Intermediate to advanced
-@black-rocks|Black Rocks|Limestone Coast|Intermediate to advanced
+@browns-beach|Brown’s Beach|Yorke Peninsula|Advanced|W (cross-onshore)|With a front, on a small swell day|Swell dumping on a rock shelf, deep green water at the far left|-|Far left end of the cove below the car park|Rock shelf, rips through the reef gaps, smooth rocks left of the car park, offshore SSE
+@black-rocks|Black Rocks|Limestone Coast|Intermediate to advanced|S (cross-shore) to SSW (cross-onshore), or NW before a winter front|November to March|Small, tidy waves and good ramps||Wide, hard sand on the northern side of the rocks|Boulders, cars on the beach, offshore SE, cold water
 @bird-island|Bird Islands|Yorke Peninsula|Intermediate to advanced (it’s offshore)
 @black-point|Black Point|Yorke Peninsula|Beginner to intermediate
 @baird-bay|Baird Bay|Eyre Peninsula|Intermediate to advanced (it can be offshore)

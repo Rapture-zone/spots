@@ -25,7 +25,7 @@
 @point-addis|Point Addis|Surf Coast|Advanced
 @point-henry|Point Henry|Geelong|Beginner to advanced
 @petersborough|Peterborough|Shipwreck Coast|Advanced
-@point-impossible-beach|Point Impossible Beach|Torquay|Intermediate to advanced
+@point-impossible-beach|Point Impossible Beach|Torquay|Intermediate to advanced|SW (cross-onshore) or WSW (cross-shore)|Summer for the SW, fronts for the WSW|Beach break, with waves on the outer reef|Low to mid|Sandy stretch on the Torquay side|Sharp rock directly downwind, wind drop-outs, offshore with any north in it, surfers
 @point-danger|Point Danger|Torquay|Advanced
 @port-arlington|Portarlington|Bellarine Peninsula|Beginner inside the harbour, advanced outside the reef
 @port-fairy-bay|Port Fairy Bay|Port Fairy|Beginner at East Beach, intermediate to advanced at South Beach

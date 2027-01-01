@@ -69,7 +69,7 @@ def page(s):
    '<div class="box">Your live Windy.app forecast sits here on the real site. Previews can’t load it.</div>')
   return f'''<!DOCTYPE html><html lang="en-AU"><head><meta charset="utf-8"><title>{e(s['name'])} kite spot guide</title>
 <meta name="claude:search" content="Kite spot guide page for {e(t)}, {e(s['state'])}: quick facts, aerial photos,{' video,' if s['video'] else ''} wind forecast, written guide and nearby spots. A sample of the shared template for the Kiting Spots website.">
-<meta name="description" content="{e(s['guide'][0][:150])}"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{e(s['guide'][0][:150])}"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://spots.kitingspots.com/{s['st']}/{s['slug']}/"><meta property="og:title" content="{e(s['name'])} kite spot guide"><meta property="og:image" content="https://spots.kitingspots.com/{s['st']}/{s['slug']}/{s['photos'][0]}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap"><style>{CSS}</style></head><body>
 <header><div class="in"><a class="logo" href="https://kitingspots.com/"><img src="{ROOT}logo.png" alt="Rapture Kiteboarding home" width="400" height="368"></a><nav aria-label="Main"><a href="https://kitingspots.com/">Home</a><a class="map" href="https://map.kitingspots.com/?spot={s['st']}/{s['slug']}">Kite Map</a><a href="https://kitingspots.com/store">Store</a><a href="https://kitingspots.com/about">About</a></nav></div></header>

@@ -1,4 +1,4 @@
-"""What Google sees: titles, descriptions, page details, sitemap.xml and robots.txt.
+"""What Google sees: titles, descriptions, page details and robots.txt.
 Run from the top folder after changing or adding guides: python3 _source/seo.py"""
 import re,glob,html,json,collections,pathlib
 B='https://spots.kitingspots.com/';e=html.escape;u=html.unescape
@@ -58,6 +58,5 @@ for st in S:
     lst(st+'/index.html',f'Kitesurfing spots in {S[st]}: {n[st]} guides',f'All {n[st]} kitesurfing spots in {S[st]} we’ve mapped, each with the best wind, tide, skill level, hazards, photos and a forecast.',B+st+'/')
 lst('index.html',f'Kitesurfing spots in Australia: {len(P)} guides',f'Guides to {len(P)} kitesurfing spots around Australia, state by state: best wind, tides, skill level, hazards, photos and video.',B)
 lst('skill-levels/index.html','Kitesurfing skill levels: beginner to advanced','What beginner, intermediate and advanced mean in our kitesurfing spot guides, and which spots suit you.',B+'skill-levels/')
-L=['','skill-levels/']+[s+'/' for s in sorted(S)]+[k+'/' for k in sorted(P)]
-open('sitemap.xml','w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{B}{x}</loc></url>\n' for x in L)+'</urlset>\n')
+# sitemap.xml is made by tell_search.py, which GitHub runs after every change
 open('robots.txt','w').write(f'User-agent: *\nAllow: /\n\nSitemap: {B}sitemap.xml\n')

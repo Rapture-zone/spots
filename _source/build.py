@@ -72,7 +72,7 @@ def page(s):
 <meta name="description" content="{e(s['guide'][0][:150])}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://spots.kitingspots.com/{s['st']}/{s['slug']}/"><meta property="og:title" content="{e(s['name'])} kite spot guide"><meta property="og:image" content="https://spots.kitingspots.com/{s['st']}/{s['slug']}/{s['photos'][0]}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap"><style>{CSS}</style></head><body>
-<header><div class="in"><a class="logo" href="https://kitingspots.com/"><img src="{ROOT}logo.png" alt="Rapture Kiteboarding home" width="400" height="368"></a><nav aria-label="Main"><a href="https://kitingspots.com/">Home</a><a class="map" href="https://map.kitingspots.com">Kite Map</a><a href="https://kitingspots.com/store">Store</a><a href="https://kitingspots.com/about">About</a></nav></div></header>
+<header><div class="in"><a class="logo" href="https://kitingspots.com/"><img src="{ROOT}logo.png" alt="Rapture Kiteboarding home" width="400" height="368"></a><nav aria-label="Main"><a href="https://kitingspots.com/">Home</a><a class="map" href="https://map.kitingspots.com/?spot={s['st']}/{s['slug']}">Kite Map</a><a href="https://kitingspots.com/store">Store</a><a href="https://kitingspots.com/about">About</a></nav></div></header>
 <main>{wave(NAVY,CREAM)}<section class="top"><div class="in"><h1>{e(s['name'])}</h1><p>{e(s['area'])}, {e(s['state'])}</p>{NOKITE if s['pid'] in ('43','45') else ''}
 <dl>{''.join(f'<div><dt>{SKILL if k=='Skill' else e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in s['facts'].items())}</dl>
 <a class="btn" data-map="{at}" data-name="{e(s['name'])}" href="https://www.google.com/maps/search/?api=1&amp;query={at}">Get directions</a></div></section>
@@ -83,11 +83,11 @@ def page(s):
 <div class="go"><a class="btn" data-map="{at}" data-name="{e(s['name'])}" href="https://www.google.com/maps/search/?api=1&amp;query={at}">Get directions</a></div></div></section></main>
 {wave(CREAM,NAVY)}<footer><div class="in"><div class="cols"><div><strong>Rapture Enterprises</strong><br>Woodman Point, Coogee, WA 6166<br><a href="mailto:adrift@kitingspots.com">adrift@kitingspots.com</a></div>
 <nav aria-label="Footer"><a href="https://kitingspots.com/terms-and-conditions">Terms and Conditions</a><a href="https://kitingspots.com/faqs">Frequently Asked Questions</a><a href="https://kitingspots.com/privacy-policy">Privacy Policy</a><a href="https://kitingspots.com/insurance">Insurance</a></nav>
-<div class="fb"><a class="btn" href="https://map.kitingspots.com">The Kite Map</a><a class="btn" href="https://www.kitingspots.com/store">Support us</a></div></div>
+<div class="fb"><a class="btn" href="https://map.kitingspots.com/?spot={s['st']}/{s['slug']}">Back to Map</a><a class="btn" href="https://www.kitingspots.com/store">Support us</a></div></div>
 <p>Rapture respectfully acknowledges the First Peoples of Australia, past, present, and emerging, on whose Land, Sea, and Waters we thrive. We honor their enduring spiritual and cultural connection to Country and recognize the shared responsibility of Traditional Owners, ourselves, and all who come to maintain and care for these sacred places.</p>
 <p>© All rights reserved. Rapture Enterprises 2026. ABN: 40724313944</p></div></footer>'''+VIEW+'</body></html>'
 def skill_page(like):
-  h=page(like); top=h[:h.index('<main>')]; bottom=h[h.index('<footer>'):]
+  h=re.sub(r'(kitingspots\.com)/\?spot=[^"]*',r'\1',page(like)).replace('>Back to Map<','>The Kite Map<'); top=h[:h.index('<main>')]; bottom=h[h.index('<footer>'):]
   top=top.replace(f"<title>{e(like['name'])} kite spot guide</title>","<title>Kitesurfing skill levels</title>")
   import re
   top=re.sub(r'<link rel="canonical".*?\n','',top,flags=re.S)

@@ -36,7 +36,10 @@ section,footer{position:relative}
 footer{background:#012a4a;color:#ffa75d;padding:28px 0 36px;font-size:16px}footer a{color:#faebd7}footer strong{font-size:20px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px 32px;padding-bottom:28px;border-bottom:1px solid #ffa75d80}
 footer nav a{display:block;width:fit-content;padding:5px 0}.fb{display:flex;flex-wrap:wrap;gap:12px;align-content:start}
-footer p{margin:18px auto 0;font-size:14px;text-align:center;max-width:860px}'''
+footer p{margin:18px auto 0;font-size:14px;text-align:center;max-width:860px}
+header nav{display:flex;flex-wrap:wrap;gap:4px 26px}header .map{color:#ffa75d}
+@media(max-width:700px){header .in{flex-wrap:nowrap;gap:12px;padding-block:10px}header .logo{width:auto}header .logo img{height:84px}
+header nav{display:grid;grid-template-columns:auto auto;gap:0 22px}header nav a{display:flex;align-items:center;min-height:27px;padding:0;font-size:16px;line-height:1.2;white-space:nowrap}}'''
 VIEW='''<script>{// Zooming the page (pinch, or browser zoom on a computer) swaps in the originals for photos on screen
 const base=devicePixelRatio,vv=window.visualViewport;
 const sharpen=()=>{if((vv?vv.scale:1)<1.15&&devicePixelRatio<base*1.15)return;
@@ -69,7 +72,7 @@ def page(s):
 <meta name="description" content="{e(s['guide'][0][:150])}"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="canonical" href="https://spots.kitingspots.com/{s['st']}/{s['slug']}/"><meta property="og:title" content="{e(s['name'])} kite spot guide"><meta property="og:image" content="https://spots.kitingspots.com/{s['st']}/{s['slug']}/{s['photos'][0]}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600&display=swap"><style>{CSS}</style></head><body>
-<header><div class="in"><a class="logo" href="https://kitingspots.com/"><img src="{ROOT}logo.png" alt="Rapture Kiteboarding home" width="400" height="368"></a><a href="https://kitingspots.com/">Home</a><a href="https://map.kitingspots.com">Kite Map</a><a href="https://kitingspots.com/store">Store</a><a href="https://kitingspots.com/about">About</a></div></header>
+<header><div class="in"><a class="logo" href="https://kitingspots.com/"><img src="{ROOT}logo.png" alt="Rapture Kiteboarding home" width="400" height="368"></a><nav aria-label="Main"><a href="https://kitingspots.com/">Home</a><a class="map" href="https://map.kitingspots.com">Kite Map</a><a href="https://kitingspots.com/store">Store</a><a href="https://kitingspots.com/about">About</a></nav></div></header>
 <main>{wave(NAVY,CREAM)}<section class="top"><div class="in"><h1>{e(s['name'])}</h1><p>{e(s['area'])}, {e(s['state'])}</p>{NOKITE if s['pid'] in ('43','45') else ''}
 <dl>{''.join(f'<div><dt>{SKILL if k=='Skill' else e(k)}</dt><dd>{e(v)}</dd></div>' for k,v in s['facts'].items())}</dl>
 <a class="btn" data-map="{at}" data-name="{e(s['name'])}" href="https://www.google.com/maps/search/?api=1&amp;query={at}">Get directions</a></div></section>

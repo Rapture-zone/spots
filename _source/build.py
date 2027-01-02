@@ -40,6 +40,8 @@ footer p{margin:18px auto 0;font-size:14px;text-align:center;max-width:860px}
 header nav{display:flex;flex-wrap:wrap;gap:4px 26px}header .map{color:#ffa75d}
 @media(max-width:700px){header .in{flex-wrap:nowrap;gap:12px;padding-block:10px}header .logo{width:auto}header .logo img{height:84px}
 header nav{display:grid;grid-template-columns:auto auto;gap:0 22px}header nav a{display:flex;align-items:center;min-height:27px;padding:0;font-size:16px;line-height:1.2;white-space:nowrap}}'''
+# Visitor counter: kitingspots.com pages only, numbers at rapture.goatcounter.com
+COUNT=r'''<script>window.goatcounter={no_onload:!/(^|\.)kitingspots\.com$/.test(location.hostname),path:p=>location.hostname.replace(/^www\./,'')+p}</script><script data-goatcounter="https://rapture.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'''
 VIEW='''<script>{// Zooming the page (pinch, or browser zoom on a computer) swaps in the originals for photos on screen
 const base=devicePixelRatio,vv=window.visualViewport;
 const sharpen=()=>{if((vv?vv.scale:1)<1.15&&devicePixelRatio<base*1.15)return;
@@ -85,7 +87,7 @@ def page(s):
 <nav aria-label="Footer"><a href="https://kitingspots.com/terms-and-conditions">Terms and Conditions</a><a href="https://kitingspots.com/faqs">Frequently Asked Questions</a><a href="https://kitingspots.com/privacy-policy">Privacy Policy</a><a href="https://kitingspots.com/insurance">Insurance</a></nav>
 <div class="fb"><a class="btn" href="https://map.kitingspots.com/?spot={s['st']}/{s['slug']}">Back to Map</a><a class="ig" href="https://www.instagram.com/kitingspots/" target="_blank" rel="noopener" title="Instagram"><img src="/instagram.png" alt="Rapture on Instagram" width="40" height="40"></a><a class="btn" href="https://www.kitingspots.com/store">Support us</a></div></div>
 <p>Rapture respectfully acknowledges the First Peoples of Australia, past, present, and emerging, on whose Land, Sea, and Waters we thrive. We honor their enduring spiritual and cultural connection to Country and recognize the shared responsibility of Traditional Owners, ourselves, and all who come to maintain and care for these sacred places.</p>
-<p>© All rights reserved. Rapture Enterprises 2027. ABN: 40724313944</p></div></footer>'''+VIEW+'</body></html>'
+<p>© All rights reserved. Rapture Enterprises 2027. ABN: 40724313944</p></div></footer>'''+VIEW+COUNT+'</body></html>'
 def skill_page(like):
   h=re.sub(r'(kitingspots\.com)/\?spot=[^"]*',r'\1',page(like)).replace('>Back to Map<','>The Kite Map<'); top=h[:h.index('<main>')]; bottom=h[h.index('<footer>'):]
   top=top.replace(f"<title>{e(like['name'])} kite spot guide</title>","<title>Kitesurfing skill levels</title>")
